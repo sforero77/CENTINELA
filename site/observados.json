@@ -1,6 +1,6 @@
 {
   "schema": "centinela/observados/1.0",
-  "generado_utc": "2026-11-29T10:55:20Z",
+  "generado_utc": "2026-11-29T11:55:20Z",
   "ventana_dias": 5,
   "nota": "Sismos vistos por el vigía y no despachados: por debajo del umbral de reporte. No se midió su impacto: esto no es una estimación de cero, es la ausencia de una medición.",
   "eventos": [
@@ -91,17 +91,6 @@
       "origen_utc": "2026-11-24T13:22:38Z",
       "razon": "M4.8 < umbral M5.5",
       "iso3": "CHL"
-    },
-    {
-      "usgs_id": "us6000ud6z",
-      "mag": 5.2,
-      "lon": -93.2417,
-      "lat": 14.442,
-      "depth_km": 35.0,
-      "lugar": "93 km al OSO de Puerto Madero, México",
-      "origen_utc": "2026-11-24T11:51:44Z",
-      "razon": "M5.2 < umbral M5.5",
-      "iso3": "MEX"
     }
   ]
 }
