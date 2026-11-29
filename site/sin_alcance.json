@@ -47,15 +47,15 @@
     {
       "usgs_id": "us7000ty1a",
       "mag": 5.8,
-      "lon": -75.8807,
-      "lat": -14.9934,
-      "depth_km": 10.0,
-      "lugar": "79 km al OSO de Changuillo, Perú",
+      "lon": -75.9527,
+      "lat": -15.016,
+      "depth_km": 14.0,
+      "lugar": "87 km al OSO de Changuillo, Perú",
       "origen_utc": "2026-11-13T16:43:02Z",
-      "razon": "Se midió con el ShakeMap v4: la sacudida no llegó a zonas habitadas con intensidad VI (MMI 5,5)",
+      "razon": "Se midió con el ShakeMap v5: la sacudida no llegó a zonas habitadas con intensidad VI (MMI 5,5)",
       "iso3": "PER",
       "mmi_max_poblado": null,
-      "shakemap_version": 4,
+      "shakemap_version": 5,
       "backtest": false
     },
     {
