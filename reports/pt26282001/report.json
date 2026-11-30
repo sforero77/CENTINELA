@@ -13,7 +13,7 @@
   "inputs": {
     "shakemap_version": 7,
     "groundfailure_version": 5,
-    "exposure_manifest": "pan-v0.5",
+    "exposure_manifest": "pan-v0.6",
     "modelo_deslizamiento": "jessee_2018_model.tif",
     "modelo_licuefaccion": "zhu_2017_general_model.tif",
     "shakemap_fuente": "us",
@@ -26,20 +26,20 @@
     "pop_mmi6p": 47690.66886872053,
     "pop_mmi7p": 8223.793668789789,
     "pop_mmi8p": 82.84287416934967,
-    "pop_65p_mmi7p": 1081.945162878021,
-    "pop_65p_mmi6p": 6729.060850781499,
-    "bld_mmi6p": 35064.0,
+    "pop_65p_mmi7p": 1081.94516287802,
+    "pop_65p_mmi6p": 6729.060850781497,
+    "bld_mmi6p": 35057.0,
     "built_m2_mmi6p": 4303086.0,
     "health_mmi6p": 10.0,
     "edu_mmi6p": 68.0,
-    "road_km_mmi6p": 1055.9953302298113,
-    "road_km_principal_mmi6p": 171.26103251941367,
+    "road_km_mmi6p": 1055.9597858706095,
+    "road_km_principal_mmi6p": 171.2610325194277,
     "bld_mmi7p": 5785.0,
     "built_m2_mmi7p": 609827.0,
     "health_mmi7p": 3.0,
     "edu_mmi7p": 3.0,
-    "road_km_mmi7p": 183.01194126943358,
-    "road_km_principal_mmi7p": 21.152972451891394,
+    "road_km_mmi7p": 183.01194126940683,
+    "road_km_principal_mmi7p": 21.152972451890502,
     "pop_ls_alta": 0.0,
     "pop_lq_alta": 13806.135984849185
   },
@@ -73,13 +73,6 @@
       "pop_banda": 0.0
     },
     {
-      "adm2_id": "PA1304",
-      "nombre": "La Mesa",
-      "mmi_max": 5.5,
-      "pop_mmi7p": 0.0,
-      "pop_banda": 0.0
-    },
-    {
       "adm2_id": "PA1306",
       "nombre": "Mariato",
       "mmi_max": 5.5,
@@ -94,6 +87,13 @@
       "pop_banda": 0.0
     },
     {
+      "adm2_id": "PA1304",
+      "nombre": "La Mesa",
+      "mmi_max": 5.5,
+      "pop_mmi7p": 0.0,
+      "pop_banda": 0.0
+    },
+    {
       "adm2_id": "PA0213",
       "nombre": "Tolé",
       "mmi_max": 5.5,
@@ -101,8 +101,8 @@
       "pop_banda": 0.0
     },
     {
-      "adm2_id": "PA0212",
-      "nombre": "San Lorenzo",
+      "adm2_id": "PA0707",
+      "nombre": "Santa María",
       "mmi_max": 5.0,
       "pop_mmi7p": 0.0,
       "pop_banda": 0.0
@@ -115,27 +115,6 @@
       "pop_banda": 0.0
     },
     {
-      "adm2_id": "PA1005",
-      "nombre": "Ñürüm",
-      "mmi_max": 5.0,
-      "pop_mmi7p": 0.0,
-      "pop_banda": 0.0
-    },
-    {
-      "adm2_id": "PA0707",
-      "nombre": "Santa María",
-      "mmi_max": 5.0,
-      "pop_mmi7p": 0.0,
-      "pop_banda": 0.0
-    },
-    {
-      "adm2_id": "PA1301",
-      "nombre": "Atalaya",
-      "mmi_max": 5.0,
-      "pop_mmi7p": 0.0,
-      "pop_banda": 0.0
-    },
-    {
       "adm2_id": "PA0702",
       "nombre": "Las Minas",
       "mmi_max": 5.0,
@@ -143,8 +122,29 @@
       "pop_banda": 0.0
     },
     {
+      "adm2_id": "PA1309",
+      "nombre": "San Francisco",
+      "mmi_max": 5.0,
+      "pop_mmi7p": 0.0,
+      "pop_banda": 0.0
+    },
+    {
+      "adm2_id": "PA1302",
+      "nombre": "Calobre",
+      "mmi_max": 5.0,
+      "pop_mmi7p": 0.0,
+      "pop_banda": 0.0
+    },
+    {
       "adm2_id": "PA0704",
       "nombre": "Ocú",
+      "mmi_max": 5.0,
+      "pop_mmi7p": 0.0,
+      "pop_banda": 0.0
+    },
+    {
+      "adm2_id": "PA1303",
+      "nombre": "Cañazas",
       "mmi_max": 5.0,
       "pop_mmi7p": 0.0,
       "pop_banda": 0.0
@@ -266,6 +266,6 @@
     "No reemplaza a los servicios geológicos ni a las unidades de gestión del riesgo.",
     "Fuentes, vintages y versiones consumidas: ver manifiesto enlazado."
   ],
-  "generado_utc": "2026-11-21T16:28:41Z",
+  "generado_utc": "2026-11-30T20:22:42Z",
   "pipeline_version": "0.1.0"
 }
