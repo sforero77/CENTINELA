@@ -97,12 +97,12 @@
     "lon": -76.2558,
     "lat": 4.8601,
     "pop_mmi7p": 6389281.248894794,
-    "pop_mmi6p": 7948989.6265410455,
+    "pop_mmi6p": 7948989.626541051,
     "utc": "2026-08-10T12:34:28Z",
     "shakemap_version": 11,
     "preliminar": false,
     "backtest": true,
-    "generado_utc": "2026-11-21T16:29:19Z"
+    "generado_utc": "2026-11-30T20:27:07Z"
   },
   {
     "usgs_id": "us6000t7zp",

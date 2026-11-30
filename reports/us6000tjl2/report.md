@@ -13,14 +13,12 @@
 | Población en MMI≥VI | 7,9 millones |
 | Población en MMI≥VII | 6,4 millones |
 | Población en MMI≥VIII | 890 mil |
-| Edificaciones en MMI≥VII | 1 millón |
+| Edificaciones en MMI≥VII | 1,1 millones |
 | Sedes de salud en MMI≥VII | 1.860 |
 | Sedes educativas en MMI≥VII | 2.087 |
-| Vías primarias y secundarias en MMI≥VII | 3.800 km |
+| Vías primarias y secundarias en MMI≥VII | 3.700 km |
 | Vías locales en MMI≥VII | 29 mil km |
 | Superficie construida en MMI≥VII | 164,7 km² |
-
-El satélite detecta **1,6 veces** más superficie construida de la que explicarían las 1 millón de edificaciones registradas en MMI≥VII. La diferencia suele ser asentamiento informal o zona rural dispersa sin mapear: **el conteo de edificaciones se queda corto ahí, y la superficie construida no**.
 
 Las cifras de esta tabla van redondeadas a dos cifras significativas, que es la precisión que un modelo de exposición sostiene. Las exactas están en el CSV municipal y en `report.json`.
 
@@ -70,6 +68,8 @@ Discrepancia entre GHS-POP y WorldPop en las bandas MMI publicadas: **0,2 %**.
 ## Cambios frente a la versión anterior
 
 - Recálculo con el mismo ShakeMap v11 (us) (cambió el cálculo o el activo de exposición, no USGS)
+- Edificaciones en MMI≥VII: 1 millón → 1,1 millones
+- Recálculo con el mismo ShakeMap v11 (us) (cambió el cálculo o el activo de exposición, no USGS)
 - Cambio de convención: las franjas son ahora las clases de intensidad del USGS (VI desde MMI 5,5, VII desde 6,5, VIII desde 7,5), no decimales literales (≥6,0 / ≥7,0 / ≥8,0). Las cifras cambian por la regla, no por los datos.
 - Población en MMI≥VI: 7,1 millones → 7,9 millones
 - Población en MMI≥VII: 2,4 millones → 6,4 millones
@@ -97,8 +97,8 @@ Discrepancia entre GHS-POP y WorldPop en las bandas MMI publicadas: **0,2 %**.
 
 - ShakeMap consumido: **v11** de `us`
 - Ground Failure consumido: **v10** de `us`
-- Manifiesto de exposición: [`col-v0.9`](https://github.com/sforero77/CENTINELA/blob/main/data/manifests/COL.yaml)
-- Pipeline: `0.1.0` · Generado: 2026-11-21T16:29:19Z
+- Manifiesto de exposición: [`col-v0.10`](https://github.com/sforero77/CENTINELA/blob/main/data/manifests/COL.yaml)
+- Pipeline: `0.1.0` · Generado: 2026-11-30T20:27:07Z
 
 ## Advertencias
 

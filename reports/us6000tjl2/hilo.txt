@@ -1,6 +1,6 @@
 1/4 Sismo M7,4 · 4 km al SSO de San José del Palmar, Colombia (2026-08-10 12:34 UTC, 116 km de profundidad). Reporte automático de EXPOSICIÓN estimada de CENTINELA. No es un reporte de daños.
 
-2/4 Personas dentro de intensidad MMI≥VI: 7,9 millones. Dentro de MMI≥VII: 6,4 millones. Edificaciones en MMI≥VII: 1 millón.
+2/4 Personas dentro de intensidad MMI≥VI: 7,9 millones. Dentro de MMI≥VII: 6,4 millones. Edificaciones en MMI≥VII: 1,1 millones.
 
 3/4 Municipios más expuestos (MMI≥VII): Santiago de Cali, Pereira, Buenaventura.
 

@@ -1,5 +1,5 @@
 {
-  "generado_utc": "2026-11-30T20:26:45Z",
+  "generado_utc": "2026-11-30T20:27:09Z",
   "objetivo": {
     "p50_min": 60,
     "p95_min": 90,
@@ -80,7 +80,7 @@
       "minutos": 34011.1,
       "backtest": true,
       "shakemap": 11,
-      "actualizado_utc": "2026-11-21T16:29:20Z"
+      "actualizado_utc": "2026-11-30T20:27:08Z"
     },
     {
       "usgs_id": "us6000t7zp",
