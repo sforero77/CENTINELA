@@ -13,7 +13,7 @@
   "inputs": {
     "shakemap_version": 7,
     "groundfailure_version": 3,
-    "exposure_manifest": "mex-v0.5",
+    "exposure_manifest": "mex-v0.6",
     "modelo_deslizamiento": "jessee_2018_model.tif",
     "modelo_licuefaccion": "zhu_2017_general_model.tif",
     "shakemap_fuente": "us",
@@ -23,23 +23,23 @@
   "radios": [],
   "backtest": true,
   "totales": {
-    "pop_mmi6p": 1307893.0816742068,
-    "pop_mmi7p": 1006653.0645814235,
+    "pop_mmi6p": 1307893.0816742075,
+    "pop_mmi7p": 1006653.0645814239,
     "pop_mmi8p": 60256.5972105714,
-    "pop_65p_mmi7p": 99211.67386792105,
-    "pop_65p_mmi6p": 126978.12380648727,
-    "bld_mmi6p": 564330.0,
+    "pop_65p_mmi7p": 99211.67386792116,
+    "pop_65p_mmi6p": 126978.12380648732,
+    "bld_mmi6p": 567289.0,
     "built_m2_mmi6p": 73160547.0,
     "health_mmi6p": 194.0,
     "edu_mmi6p": 3457.0,
-    "road_km_mmi6p": 10155.991300595328,
-    "road_km_principal_mmi6p": 1276.5301755042356,
-    "bld_mmi7p": 385434.0,
+    "road_km_mmi6p": 10156.218837201317,
+    "road_km_principal_mmi6p": 1276.5301755163885,
+    "bld_mmi7p": 388325.0,
     "built_m2_mmi7p": 53338476.0,
     "health_mmi7p": 176.0,
     "edu_mmi7p": 3383.0,
-    "road_km_mmi7p": 6123.300595698125,
-    "road_km_principal_mmi7p": 842.1851094879922,
+    "road_km_mmi7p": 6123.530878476357,
+    "road_km_principal_mmi7p": 842.1851094909173,
     "pop_ls_alta": 2668.9061822016956,
     "pop_lq_alta": 73235.68414269114
   },
@@ -48,8 +48,8 @@
       "adm2_id": "MX12001",
       "nombre": "Acapulco de Juárez",
       "mmi_max": 7.5,
-      "pop_mmi7p": 880198.9725385159,
-      "pop_banda": 880198.9725385159
+      "pop_mmi7p": 880198.9725385158,
+      "pop_banda": 880198.9725385158
     },
     {
       "adm2_id": "MX12021",
@@ -236,6 +236,6 @@
     "No reemplaza a los servicios geológicos ni a las unidades de gestión del riesgo.",
     "Fuentes, vintages y versiones consumidas: ver manifiesto enlazado."
   ],
-  "generado_utc": "2026-11-21T16:30:09Z",
+  "generado_utc": "2026-11-30T20:29:56Z",
   "pipeline_version": "0.1.0"
 }
