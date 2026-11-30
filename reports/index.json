@@ -307,12 +307,12 @@
     "lon": -93.8993,
     "lat": 15.0222,
     "pop_mmi7p": 65293.23618813697,
-    "pop_mmi6p": 1475537.9253813361,
+    "pop_mmi6p": 1475537.925381336,
     "utc": "2017-09-08T04:49:19Z",
     "shakemap_version": 1,
     "preliminar": false,
     "backtest": true,
-    "generado_utc": "2026-11-21T16:31:45Z"
+    "generado_utc": "2026-11-30T20:24:32Z"
   },
   {
     "usgs_id": "us20009mbt",

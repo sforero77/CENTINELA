@@ -13,7 +13,7 @@
   "inputs": {
     "shakemap_version": 1,
     "groundfailure_version": 1,
-    "exposure_manifest": "mex-v0.5",
+    "exposure_manifest": "mex-v0.6",
     "modelo_deslizamiento": "nowicki_2014_global_model.tif",
     "modelo_licuefaccion": "zhu_2017_general_model.tif",
     "shakemap_fuente": "atlas",
@@ -23,25 +23,25 @@
   "radios": [],
   "backtest": true,
   "totales": {
-    "pop_mmi6p": 1475537.9253813361,
+    "pop_mmi6p": 1475537.925381336,
     "pop_mmi7p": 65293.23618813697,
     "pop_mmi8p": 0.0,
-    "pop_65p_mmi7p": 6479.027841335215,
-    "pop_65p_mmi6p": 135089.16797748354,
-    "bld_mmi6p": 887631.0,
+    "pop_65p_mmi7p": 6479.027841335225,
+    "pop_65p_mmi6p": 135089.16797748356,
+    "bld_mmi6p": 887443.0,
     "built_m2_mmi6p": 140887086.0,
     "health_mmi6p": 251.0,
     "edu_mmi6p": 421.0,
-    "road_km_mmi6p": 21126.61314078321,
-    "road_km_principal_mmi6p": 1896.888489678164,
+    "road_km_mmi6p": 21130.18877846369,
+    "road_km_principal_mmi6p": 1896.8884896781474,
     "bld_mmi7p": 45728.0,
     "built_m2_mmi7p": 7485340.0,
     "health_mmi7p": 5.0,
     "edu_mmi7p": 8.0,
-    "road_km_mmi7p": 1300.974224578381,
-    "road_km_principal_mmi7p": 65.62680603962133,
+    "road_km_mmi7p": 1300.974224578343,
+    "road_km_principal_mmi7p": 65.62680603962099,
     "pop_ls_alta": 3726.6235851335805,
-    "pop_lq_alta": 549345.9026963722
+    "pop_lq_alta": 549345.9026963721
   },
   "top_municipios": [
     {
@@ -232,6 +232,6 @@
     "No reemplaza a los servicios geológicos ni a las unidades de gestión del riesgo.",
     "Fuentes, vintages y versiones consumidas: ver manifiesto enlazado."
   ],
-  "generado_utc": "2026-11-21T16:31:45Z",
+  "generado_utc": "2026-11-30T20:24:32Z",
   "pipeline_version": "0.1.0"
 }
