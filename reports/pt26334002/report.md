@@ -27,7 +27,7 @@ Discrepancia entre GHS-POP y WorldPop: **no se calcula en un reporte preliminar*
 - ShakeMap consumido: **ninguno** (no publicado aún)
 - Ground Failure consumido: **ninguno** (no publicado aún)
 - Manifiesto de exposición: [`mex-v0.6`](https://github.com/sforero77/CENTINELA/blob/main/data/manifests/MEX.yaml)
-- Pipeline: `0.1.0` · Generado: 2026-11-30T13:45:59Z
+- Pipeline: `0.1.0` · Generado: 2026-11-30T13:51:03Z
 
 ## Advertencias
 

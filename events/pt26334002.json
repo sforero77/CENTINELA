@@ -15,12 +15,14 @@
     "despachado": "2026-11-30T13:50:26Z",
     "detectado": "2026-11-30T13:45:27Z",
     "preliminar": "2026-11-30T13:45:57Z",
+    "preliminar_ultimo": "2026-11-30T13:51:00Z",
     "usgs_origen": "2026-11-30T13:35:59Z"
   },
   "hashes": {},
-  "intentos_preliminar": 1,
+  "intentos_preliminar": 2,
   "backtest": false,
   "notas": [
+    "sin ShakeMap disponible aun",
     "sin ShakeMap disponible aun"
   ]
 }
