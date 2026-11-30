@@ -352,11 +352,11 @@
     "lon": -79.9218,
     "lat": 0.3819,
     "pop_mmi7p": 3406574.1135585005,
-    "pop_mmi6p": 8649608.295044685,
+    "pop_mmi6p": 8649608.295044687,
     "utc": "2016-04-16T23:58:36Z",
     "shakemap_version": 1,
     "preliminar": false,
     "backtest": true,
-    "generado_utc": "2026-11-21T16:32:10Z"
+    "generado_utc": "2026-11-30T20:23:59Z"
   }
 ]
