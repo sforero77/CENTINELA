@@ -1,6 +1,6 @@
 {
   "usgs_id": "pt26334002",
-  "estado": "detectado",
+  "estado": "preliminar",
   "mag": 6.8,
   "lon": -93.758,
   "lat": 16.367,
@@ -13,10 +13,13 @@
   },
   "timestamps": {
     "detectado": "2026-11-30T13:45:27Z",
+    "preliminar": "2026-11-30T13:45:57Z",
     "usgs_origen": "2026-11-30T13:35:59Z"
   },
   "hashes": {},
-  "intentos_preliminar": 0,
+  "intentos_preliminar": 1,
   "backtest": false,
-  "notas": []
+  "notas": [
+    "sin ShakeMap disponible aun"
+  ]
 }
