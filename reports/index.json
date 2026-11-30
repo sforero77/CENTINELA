@@ -157,12 +157,12 @@
     "lon": -79.8518,
     "lat": -2.7834,
     "pop_mmi7p": 745340.7991143554,
-    "pop_mmi6p": 6128237.5388336545,
+    "pop_mmi6p": 6128237.538833662,
     "utc": "2023-03-18T17:12:52Z",
     "shakemap_version": 7,
     "preliminar": false,
     "backtest": true,
-    "generado_utc": "2026-11-21T16:29:59Z"
+    "generado_utc": "2026-11-30T20:30:17Z"
   },
   {
     "usgs_id": "us7000f93v",
