@@ -14,8 +14,8 @@
 | Población en MMI≥VII | 92 mil |
 | Población en MMI≥VIII | 490 |
 | Edificaciones en MMI≥VII | 95 mil |
-| Sedes de salud en MMI≥VII | 39 |
-| Sedes educativas en MMI≥VII | 92 |
+| Sedes de salud en MMI≥VII | 78 |
+| Sedes educativas en MMI≥VII | 187 |
 | Vías primarias y secundarias en MMI≥VII | 170 km |
 | Vías locales en MMI≥VII | 3.300 km |
 | Superficie construida en MMI≥VII | 8,9 km² |
@@ -49,6 +49,9 @@ Discrepancia entre GHS-POP y WorldPop en las bandas MMI publicadas: **33,5 %**.
 ## Cambios frente a la versión anterior
 
 - Recálculo con el mismo ShakeMap v1 (atlas) (cambió el cálculo o el activo de exposición, no USGS)
+- Sedes de salud en MMI≥VII: 39 → 78
+- Sedes educativas en MMI≥VII: 92 → 190
+- Recálculo con el mismo ShakeMap v1 (atlas) (cambió el cálculo o el activo de exposición, no USGS)
 - Cambio de convención: las franjas son ahora las clases de intensidad del USGS (VI desde MMI 5,5, VII desde 6,5, VIII desde 7,5), no decimales literales (≥6,0 / ≥7,0 / ≥8,0). Las cifras cambian por la regla, no por los datos.
 - Población en MMI≥VI: 200 mil → 220 mil
 - Población en MMI≥VII: 57 mil → 92 mil
@@ -68,8 +71,8 @@ Discrepancia entre GHS-POP y WorldPop en las bandas MMI publicadas: **33,5 %**.
 
 - ShakeMap consumido: **v1** de `atlas`
 - Ground Failure consumido: **ninguno** (no publicado aún)
-- Manifiesto de exposición: [`chl-v0.5`](https://github.com/sforero77/CENTINELA/blob/main/data/manifests/CHL.yaml)
-- Pipeline: `0.1.0` · Generado: 2026-11-21T16:31:53Z
+- Manifiesto de exposición: [`chl-v0.6`](https://github.com/sforero77/CENTINELA/blob/main/data/manifests/CHL.yaml)
+- Pipeline: `0.1.0` · Generado: 2026-11-30T20:23:04Z
 
 ## Advertencias
 
