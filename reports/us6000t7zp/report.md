@@ -14,13 +14,13 @@
 | Población en MMI≥VII | 4,5 millones |
 | Población en MMI≥VIII | 900 mil |
 | Edificaciones en MMI≥VII | 930 mil |
-| Sedes de salud en MMI≥VII | 952 |
-| Sedes educativas en MMI≥VII | 1.436 |
+| Sedes de salud en MMI≥VII | 971 |
+| Sedes educativas en MMI≥VII | 1.453 |
 | Vías primarias y secundarias en MMI≥VII | 1.900 km |
 | Vías locales en MMI≥VII | 11 mil km |
 | Superficie construida en MMI≥VII | 144,6 km² |
 
-El satélite detecta **1,6 veces** más superficie construida de la que explicarían las 930 mil edificaciones registradas en MMI≥VII. La diferencia suele ser asentamiento informal o zona rural dispersa sin mapear: **el conteo de edificaciones se queda corto ahí, y la superficie construida no**.
+El satélite detecta **1,5 veces** más superficie construida de la que explicarían las 930 mil edificaciones registradas en MMI≥VII. La diferencia suele ser asentamiento informal o zona rural dispersa sin mapear: **el conteo de edificaciones se queda corto ahí, y la superficie construida no**.
 
 Las cifras de esta tabla van redondeadas a dos cifras significativas, que es la precisión que un modelo de exposición sostiene. Las exactas están en el CSV municipal y en `report.json`.
 
@@ -70,6 +70,9 @@ Discrepancia entre GHS-POP y WorldPop en las bandas MMI publicadas: **12,4 %**.
 ## Cambios frente a la versión anterior
 
 - Recálculo con el mismo ShakeMap v16 (us) (cambió el cálculo o el activo de exposición, no USGS)
+- Sedes de salud en MMI≥VII: 950 → 970
+- Sedes educativas en MMI≥VII: 1.400 → 1.500
+- Recálculo con el mismo ShakeMap v16 (us) (cambió el cálculo o el activo de exposición, no USGS)
 - Cambio de convención: las franjas son ahora las clases de intensidad del USGS (VI desde MMI 5,5, VII desde 6,5, VIII desde 7,5), no decimales literales (≥6,0 / ≥7,0 / ≥8,0). Las cifras cambian por la regla, no por los datos.
 - Población en MMI≥VI: 7,5 millones → 9,6 millones
 - Población en MMI≥VII: 2,6 millones → 4,5 millones
@@ -89,8 +92,8 @@ Discrepancia entre GHS-POP y WorldPop en las bandas MMI publicadas: **12,4 %**.
 
 - ShakeMap consumido: **v16** de `us`
 - Ground Failure consumido: **v13** de `us`
-- Manifiesto de exposición: [`ven-v0.5`](https://github.com/sforero77/CENTINELA/blob/main/data/manifests/VEN.yaml)
-- Pipeline: `0.1.0` · Generado: 2026-11-21T16:29:30Z
+- Manifiesto de exposición: [`ven-v0.6`](https://github.com/sforero77/CENTINELA/blob/main/data/manifests/VEN.yaml)
+- Pipeline: `0.1.0` · Generado: 2026-11-30T20:26:41Z
 
 ## Advertencias
 

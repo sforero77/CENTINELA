@@ -111,13 +111,13 @@
     "iso3": "VEN",
     "lon": -67.2205,
     "lat": 10.5955,
-    "pop_mmi7p": 4466837.57396888,
-    "pop_mmi6p": 9618861.07470147,
+    "pop_mmi7p": 4466837.573968882,
+    "pop_mmi6p": 9618861.074701482,
     "utc": "2026-06-24T22:05:04Z",
     "shakemap_version": 16,
     "preliminar": false,
     "backtest": true,
-    "generado_utc": "2026-11-21T16:29:30Z"
+    "generado_utc": "2026-11-30T20:26:41Z"
   },
   {
     "usgs_id": "us6000t7zc",
