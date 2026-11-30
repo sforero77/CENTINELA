@@ -9,14 +9,14 @@
 | Población en MMI≥VI | 7.900 |
 | Población en MMI≥VII | el evento no llegó a esta banda |
 | Población en MMI≥VIII | el evento no llegó a esta banda |
-| Edificaciones en MMI≥VI | 7.700 |
+| Edificaciones en MMI≥VI | 7.600 |
 | Sedes de salud en MMI≥VI | 1 |
 | Sedes educativas en MMI≥VI | 0 |
 | Vías primarias y secundarias en MMI≥VI | 21 km |
 | Vías locales en MMI≥VI | 520 km |
 | Superficie construida en MMI≥VI | 1,3 km² |
 
-El satélite detecta **1,6 veces** más superficie construida de la que explicarían las 7.700 edificaciones registradas en MMI≥VI. La diferencia suele ser asentamiento informal o zona rural dispersa sin mapear: **el conteo de edificaciones se queda corto ahí, y la superficie construida no**.
+El satélite detecta **1,7 veces** más superficie construida de la que explicarían las 7.600 edificaciones registradas en MMI≥VI. La diferencia suele ser asentamiento informal o zona rural dispersa sin mapear: **el conteo de edificaciones se queda corto ahí, y la superficie construida no**.
 
 Las cifras de esta tabla van redondeadas a dos cifras significativas, que es la precisión que un modelo de exposición sostiene. Las exactas están en el CSV municipal y en `report.json`.
 
@@ -80,8 +80,8 @@ Discrepancia entre GHS-POP y WorldPop en las bandas MMI publicadas: **5,4 %**.
 
 - ShakeMap consumido: **v4** de `us`
 - Ground Failure consumido: **v4** de `us`
-- Manifiesto de exposición: [`pan-v0.5`](https://github.com/sforero77/CENTINELA/blob/main/data/manifests/PAN.yaml)
-- Pipeline: `0.1.0` · Generado: 2026-11-21T16:28:49Z
+- Manifiesto de exposición: [`pan-v0.6`](https://github.com/sforero77/CENTINELA/blob/main/data/manifests/PAN.yaml)
+- Pipeline: `0.1.0` · Generado: 2026-11-30T20:27:20Z
 
 ## Advertencias
 

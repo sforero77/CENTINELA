@@ -13,7 +13,7 @@
   "inputs": {
     "shakemap_version": 4,
     "groundfailure_version": 4,
-    "exposure_manifest": "pan-v0.5",
+    "exposure_manifest": "pan-v0.6",
     "modelo_deslizamiento": "jessee_2018_model.tif",
     "modelo_licuefaccion": "zhu_2017_general_model.tif",
     "shakemap_fuente": "us",
@@ -27,13 +27,13 @@
     "pop_mmi7p": 0.0,
     "pop_mmi8p": 0.0,
     "pop_65p_mmi7p": 0.0,
-    "pop_65p_mmi6p": 1819.9992817568154,
-    "bld_mmi6p": 7674.0,
+    "pop_65p_mmi6p": 1819.999281756816,
+    "bld_mmi6p": 7633.0,
     "built_m2_mmi6p": 1263078.0,
     "health_mmi6p": 1.0,
     "edu_mmi6p": 0.0,
-    "road_km_mmi6p": 540.3893362214152,
-    "road_km_principal_mmi6p": 21.197975577920875,
+    "road_km_mmi6p": 539.0327515843237,
+    "road_km_principal_mmi6p": 21.19797557792389,
     "bld_mmi7p": 0.0,
     "built_m2_mmi7p": 0.0,
     "health_mmi7p": 0.0,
@@ -73,15 +73,15 @@
       "pop_banda": 67.78562732040882
     },
     {
-      "adm2_id": "PA0904",
-      "nombre": "Macaracas",
+      "adm2_id": "PA0901",
+      "nombre": "Guararé",
       "mmi_max": 5.0,
       "pop_mmi7p": 0.0,
       "pop_banda": 0.0
     },
     {
-      "adm2_id": "PA0901",
-      "nombre": "Guararé",
+      "adm2_id": "PA0904",
+      "nombre": "Macaracas",
       "mmi_max": 5.0,
       "pop_mmi7p": 0.0,
       "pop_banda": 0.0
@@ -175,6 +175,6 @@
     "No reemplaza a los servicios geológicos ni a las unidades de gestión del riesgo.",
     "Fuentes, vintages y versiones consumidas: ver manifiesto enlazado."
   ],
-  "generado_utc": "2026-11-21T16:28:49Z",
+  "generado_utc": "2026-11-30T20:27:20Z",
   "pipeline_version": "0.1.0"
 }
