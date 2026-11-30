@@ -18,7 +18,7 @@
     "detectado": "2026-10-09T18:50:22Z",
     "preliminar": "2026-10-09T18:50:55Z",
     "publicado": "2026-10-09T18:55:55Z",
-    "publicado_ultimo": "2026-11-21T16:28:46Z",
+    "publicado_ultimo": "2026-11-30T20:27:46Z",
     "usgs_origen": "2026-10-09T18:37:46Z"
   },
   "hashes": {},
@@ -31,6 +31,7 @@
     "ShakeMap v1 (us) -> v2 (us)",
     "ShakeMap v2 (us) -> v3 (us)",
     "ShakeMap v3 (us) -> v4 (us)",
+    "reproceso forzado: el pipeline cambio, no los productos",
     "reproceso forzado: el pipeline cambio, no los productos"
   ]
 }

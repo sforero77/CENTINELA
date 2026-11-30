@@ -48,7 +48,7 @@ Las dos cifras usan **la misma convención**: las clases de intensidad del USGS 
 
 ## Incertidumbre y calidad
 
-Discrepancia entre GHS-POP y WorldPop en las bandas MMI publicadas: **6,9 %**.
+Discrepancia entre GHS-POP y WorldPop en las bandas MMI publicadas: **7,0 %**.
 
 ## Cambios frente a la versión anterior
 
@@ -92,8 +92,8 @@ Discrepancia entre GHS-POP y WorldPop en las bandas MMI publicadas: **6,9 %**.
 
 - ShakeMap consumido: **v4** de `us`
 - Ground Failure consumido: **v4** de `us`
-- Manifiesto de exposición: [`pan-v0.5`](https://github.com/sforero77/CENTINELA/blob/main/data/manifests/PAN.yaml)
-- Pipeline: `0.1.0` · Generado: 2026-11-21T16:28:45Z
+- Manifiesto de exposición: [`pan-v0.6`](https://github.com/sforero77/CENTINELA/blob/main/data/manifests/PAN.yaml)
+- Pipeline: `0.1.0` · Generado: 2026-11-30T20:27:42Z
 
 ## Advertencias
 
