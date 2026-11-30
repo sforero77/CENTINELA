@@ -1,5 +1,5 @@
 {
-  "generado_utc": "2026-11-30T20:24:50Z",
+  "generado_utc": "2026-11-30T20:25:09Z",
   "objetivo": {
     "p50_min": 60,
     "p95_min": 90,
@@ -188,7 +188,7 @@
       "minutos": 4541406.2,
       "backtest": true,
       "shakemap": 1,
-      "actualizado_utc": "2026-11-21T16:31:24Z"
+      "actualizado_utc": "2026-11-30T20:25:08Z"
     },
     {
       "usgs_id": "us2000bmhe",
