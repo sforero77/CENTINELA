@@ -2,14 +2,14 @@
   "usgs_id": "pt26334002",
   "estado": "sin_alcance",
   "mag": 6.8,
-  "lon": -93.5133,
-  "lat": 16.4862,
-  "depth_km": 145.107,
-  "lugar": "8 km al ONO de Nuevo México, México",
+  "lon": -93.598,
+  "lat": 16.475,
+  "depth_km": 138.61,
+  "lugar": "4 km al ESE de Nueva Palestina, México",
   "origen_utc": "2026-11-30T13:35:59Z",
   "versiones_procesadas": {
-    "shakemap": 3,
-    "groundfailure": 2,
+    "shakemap": 4,
+    "groundfailure": 3,
     "shakemap_fuente": "us",
     "groundfailure_fuente": "us"
   },
@@ -19,7 +19,7 @@
     "preliminar": "2026-11-30T13:45:57Z",
     "preliminar_ultimo": "2026-11-30T13:51:00Z",
     "sin_alcance": "2026-11-30T14:06:01Z",
-    "sin_alcance_ultimo": "2026-11-30T15:51:05Z",
+    "sin_alcance_ultimo": "2026-11-30T17:50:59Z",
     "usgs_origen": "2026-11-30T13:35:59Z"
   },
   "hashes": {},
@@ -29,7 +29,8 @@
     "sin ShakeMap disponible aun",
     "sin ShakeMap disponible aun",
     "ShakeMap v0 -> v2 (us); sin alcance: la poblacion llego a MMI 5.0, bajo la clase VI (5,5)",
-    "ShakeMap v2 (us) -> v3 (us); sin alcance: la poblacion llego a MMI 5.0, bajo la clase VI (5,5)"
+    "ShakeMap v2 (us) -> v3 (us); sin alcance: la poblacion llego a MMI 5.0, bajo la clase VI (5,5)",
+    "ShakeMap v3 (us) -> v4 (us); sin alcance: la poblacion llego a MMI 5.0, bajo la clase VI (5,5)"
   ],
   "mmi_max_poblado": 5.0
 }

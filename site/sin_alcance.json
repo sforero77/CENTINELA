@@ -5,15 +5,15 @@
     {
       "usgs_id": "pt26334002",
       "mag": 6.8,
-      "lon": -93.5133,
-      "lat": 16.4862,
-      "depth_km": 145.1,
-      "lugar": "8 km al ONO de Nuevo México, México",
+      "lon": -93.598,
+      "lat": 16.475,
+      "depth_km": 138.6,
+      "lugar": "4 km al ESE de Nueva Palestina, México",
       "origen_utc": "2026-11-30T13:35:59Z",
-      "razon": "Se midió con el ShakeMap v3: la población llegó a MMI 5,0, por debajo de la intensidad VI (MMI 5,5)",
+      "razon": "Se midió con el ShakeMap v4: la población llegó a MMI 5,0, por debajo de la intensidad VI (MMI 5,5)",
       "iso3": "MEX",
       "mmi_max_poblado": 5.0,
-      "shakemap_version": 3,
+      "shakemap_version": 4,
       "backtest": false
     },
     {
