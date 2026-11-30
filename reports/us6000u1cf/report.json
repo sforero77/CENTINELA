@@ -13,7 +13,7 @@
   "inputs": {
     "shakemap_version": 6,
     "groundfailure_version": 4,
-    "exposure_manifest": "pan-v0.5",
+    "exposure_manifest": "pan-v0.6",
     "modelo_deslizamiento": "jessee_2018_model.tif",
     "modelo_licuefaccion": "zhu_2017_general_model.tif",
     "shakemap_fuente": "us",
@@ -27,19 +27,19 @@
     "pop_mmi7p": 3133.451355656609,
     "pop_mmi8p": 0.0,
     "pop_65p_mmi7p": 601.5442909021073,
-    "pop_65p_mmi6p": 3460.7669682773,
-    "bld_mmi6p": 13194.0,
+    "pop_65p_mmi6p": 3460.766968277302,
+    "bld_mmi6p": 13345.0,
     "built_m2_mmi6p": 2160598.0,
     "health_mmi6p": 1.0,
-    "edu_mmi6p": 7.0,
-    "road_km_mmi6p": 822.034708975598,
-    "road_km_principal_mmi6p": 77.25467318130485,
-    "bld_mmi7p": 2391.0,
+    "edu_mmi6p": 8.0,
+    "road_km_mmi6p": 832.809862976571,
+    "road_km_principal_mmi6p": 77.25847019443442,
+    "bld_mmi7p": 2392.0,
     "built_m2_mmi7p": 343600.0,
     "health_mmi7p": 0.0,
     "edu_mmi7p": 2.0,
-    "road_km_mmi7p": 187.95370019851643,
-    "road_km_principal_mmi7p": 27.691550613479027,
+    "road_km_mmi7p": 187.9571430316508,
+    "road_km_principal_mmi7p": 27.694993446611363,
     "pop_ls_alta": 0.0,
     "pop_lq_alta": 3861.1567672323436
   },
@@ -59,13 +59,6 @@
       "pop_banda": 395.9858515271917
     },
     {
-      "adm2_id": "PA0703",
-      "nombre": "Los Pozos",
-      "mmi_max": 6.0,
-      "pop_mmi7p": 0.0,
-      "pop_banda": 0.0
-    },
-    {
       "adm2_id": "PA1306",
       "nombre": "Mariato",
       "mmi_max": 6.0,
@@ -75,6 +68,13 @@
     {
       "adm2_id": "PA0902",
       "nombre": "Las Tablas",
+      "mmi_max": 6.0,
+      "pop_mmi7p": 0.0,
+      "pop_banda": 0.0
+    },
+    {
+      "adm2_id": "PA0703",
+      "nombre": "Los Pozos",
       "mmi_max": 6.0,
       "pop_mmi7p": 0.0,
       "pop_banda": 0.0
@@ -218,6 +218,6 @@
     "No reemplaza a los servicios geológicos ni a las unidades de gestión del riesgo.",
     "Fuentes, vintages y versiones consumidas: ver manifiesto enlazado."
   ],
-  "generado_utc": "2026-11-22T13:34:01Z",
+  "generado_utc": "2026-11-30T20:28:12Z",
   "pipeline_version": "0.1.0"
 }

@@ -98,8 +98,8 @@ Discrepancia entre GHS-POP y WorldPop en las bandas MMI publicadas: **17,5 %**.
 
 - ShakeMap consumido: **v6** de `us`
 - Ground Failure consumido: **v4** de `us`
-- Manifiesto de exposición: [`pan-v0.5`](https://github.com/sforero77/CENTINELA/blob/main/data/manifests/PAN.yaml)
-- Pipeline: `0.1.0` · Generado: 2026-11-22T13:34:01Z
+- Manifiesto de exposición: [`pan-v0.6`](https://github.com/sforero77/CENTINELA/blob/main/data/manifests/PAN.yaml)
+- Pipeline: `0.1.0` · Generado: 2026-11-30T20:28:12Z
 
 ## Advertencias
 
