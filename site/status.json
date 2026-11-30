@@ -1,5 +1,5 @@
 {
-  "generado_utc": "2026-11-30T20:23:08Z",
+  "generado_utc": "2026-11-30T20:23:35Z",
   "objetivo": {
     "p50_min": 60,
     "p95_min": 90,
@@ -179,7 +179,7 @@
       "minutos": 4225312.8,
       "backtest": true,
       "shakemap": 1,
-      "actualizado_utc": "2026-11-21T16:31:20Z"
+      "actualizado_utc": "2026-11-30T20:23:33Z"
     },
     {
       "usgs_id": "us2000cjfy",
