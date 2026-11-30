@@ -15,7 +15,7 @@
 | Población en MMI≥VIII | el evento no llegó a esta banda |
 | Edificaciones en MMI≥VI | 120 mil |
 | Sedes de salud en MMI≥VI | 39 |
-| Sedes educativas en MMI≥VI | 124 |
+| Sedes educativas en MMI≥VI | 127 |
 | Vías primarias y secundarias en MMI≥VI | 400 km |
 | Vías locales en MMI≥VI | 2.700 km |
 | Superficie construida en MMI≥VI | 22,6 km² |
@@ -75,8 +75,8 @@ Discrepancia entre GHS-POP y WorldPop en las bandas MMI publicadas: **10,0 %**.
 
 - ShakeMap consumido: **v1** de `atlas`
 - Ground Failure consumido: **v8** de `us`
-- Manifiesto de exposición: [`pan-v0.5`](https://github.com/sforero77/CENTINELA/blob/main/data/manifests/PAN.yaml)
-- Pipeline: `0.1.0` · Generado: 2026-11-21T16:30:20Z
+- Manifiesto de exposición: [`pan-v0.6`](https://github.com/sforero77/CENTINELA/blob/main/data/manifests/PAN.yaml)
+- Pipeline: `0.1.0` · Generado: 2026-11-30T20:29:18Z
 
 ## Advertencias
 
