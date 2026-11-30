@@ -13,7 +13,7 @@
   "inputs": {
     "shakemap_version": 1,
     "groundfailure_version": 0,
-    "exposure_manifest": "gtm-v0.5",
+    "exposure_manifest": "gtm-v0.6",
     "modelo_deslizamiento": "",
     "modelo_licuefaccion": "",
     "shakemap_fuente": "atlas",
@@ -23,17 +23,17 @@
   "radios": [],
   "backtest": true,
   "totales": {
-    "pop_mmi6p": 3667489.9258207306,
+    "pop_mmi6p": 3667489.9258207376,
     "pop_mmi7p": 0.0,
     "pop_mmi8p": 0.0,
     "pop_65p_mmi7p": 0.0,
-    "pop_65p_mmi6p": 185117.90052918575,
-    "bld_mmi6p": 1907160.0,
+    "pop_65p_mmi6p": 185117.9005291854,
+    "bld_mmi6p": 1908140.0,
     "built_m2_mmi6p": 243367920.0,
-    "health_mmi6p": 377.0,
+    "health_mmi6p": 378.0,
     "edu_mmi6p": 451.0,
-    "road_km_mmi6p": 25686.062344349426,
-    "road_km_principal_mmi6p": 1428.7383125427943,
+    "road_km_mmi6p": 25688.479714798745,
+    "road_km_principal_mmi6p": 1428.578766291192,
     "bld_mmi7p": 0.0,
     "built_m2_mmi7p": 0.0,
     "health_mmi7p": 0.0,
@@ -225,6 +225,6 @@
     "No reemplaza a los servicios geológicos ni a las unidades de gestión del riesgo.",
     "Fuentes, vintages y versiones consumidas: ver manifiesto enlazado."
   ],
-  "generado_utc": "2026-11-21T16:31:49Z",
+  "generado_utc": "2026-11-30T20:24:01Z",
   "pipeline_version": "0.1.0"
 }
