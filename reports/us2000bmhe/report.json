@@ -13,7 +13,7 @@
   "inputs": {
     "shakemap_version": 1,
     "groundfailure_version": 2,
-    "exposure_manifest": "cri-v0.5",
+    "exposure_manifest": "cri-v0.6",
     "modelo_deslizamiento": "jessee_2018_model.tif",
     "modelo_licuefaccion": "zhu_2017_general_model.tif",
     "shakemap_fuente": "atlas",
@@ -27,19 +27,19 @@
     "pop_mmi7p": 19751.90225534793,
     "pop_mmi8p": 0.0,
     "pop_65p_mmi7p": 2159.490476845648,
-    "pop_65p_mmi6p": 5148.781383425122,
-    "bld_mmi6p": 38646.0,
+    "pop_65p_mmi6p": 5148.7813834251165,
+    "bld_mmi6p": 38659.0,
     "built_m2_mmi6p": 6421673.0,
     "health_mmi6p": 35.0,
     "edu_mmi6p": 117.0,
-    "road_km_mmi6p": 1575.4426450020203,
-    "road_km_principal_mmi6p": 116.93737259099495,
-    "bld_mmi7p": 13082.0,
+    "road_km_mmi6p": 1575.4426450020194,
+    "road_km_principal_mmi6p": 116.93737259101418,
+    "bld_mmi7p": 13074.0,
     "built_m2_mmi7p": 2347692.0,
     "health_mmi7p": 6.0,
     "edu_mmi7p": 36.0,
-    "road_km_mmi7p": 511.81957377428444,
-    "road_km_principal_mmi7p": 46.297688076364274,
+    "road_km_mmi7p": 511.8195737742643,
+    "road_km_principal_mmi7p": 46.29768807637524,
     "pop_ls_alta": 0.0,
     "pop_lq_alta": 23376.99173382856
   },
@@ -224,6 +224,6 @@
     "No reemplaza a los servicios geológicos ni a las unidades de gestión del riesgo.",
     "Fuentes, vintages y versiones consumidas: ver manifiesto enlazado."
   ],
-  "generado_utc": "2026-11-21T16:31:31Z",
+  "generado_utc": "2026-11-30T20:24:46Z",
   "pipeline_version": "0.1.0"
 }
