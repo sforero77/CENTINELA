@@ -8,8 +8,8 @@
   "lugar": "4 km al ESE de Nueva Palestina, México",
   "origen_utc": "2026-11-30T13:35:59Z",
   "versiones_procesadas": {
-    "shakemap": 4,
-    "groundfailure": 3,
+    "shakemap": 5,
+    "groundfailure": 4,
     "shakemap_fuente": "us",
     "groundfailure_fuente": "us"
   },
@@ -19,7 +19,7 @@
     "preliminar": "2026-11-30T13:45:57Z",
     "preliminar_ultimo": "2026-11-30T13:51:00Z",
     "sin_alcance": "2026-11-30T14:06:01Z",
-    "sin_alcance_ultimo": "2026-11-30T17:50:59Z",
+    "sin_alcance_ultimo": "2026-12-01T17:26:14Z",
     "usgs_origen": "2026-11-30T13:35:59Z"
   },
   "hashes": {},
@@ -30,7 +30,8 @@
     "sin ShakeMap disponible aun",
     "ShakeMap v0 -> v2 (us); sin alcance: la poblacion llego a MMI 5.0, bajo la clase VI (5,5)",
     "ShakeMap v2 (us) -> v3 (us); sin alcance: la poblacion llego a MMI 5.0, bajo la clase VI (5,5)",
-    "ShakeMap v3 (us) -> v4 (us); sin alcance: la poblacion llego a MMI 5.0, bajo la clase VI (5,5)"
+    "ShakeMap v3 (us) -> v4 (us); sin alcance: la poblacion llego a MMI 5.0, bajo la clase VI (5,5)",
+    "ShakeMap v4 (us) -> v5 (us); sin alcance: la poblacion llego a MMI 5.0, bajo la clase VI (5,5)"
   ],
   "mmi_max_poblado": 5.0
 }
