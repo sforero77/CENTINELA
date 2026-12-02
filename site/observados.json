@@ -1,9 +1,20 @@
 {
   "schema": "centinela/observados/1.0",
-  "generado_utc": "2026-12-02T16:58:19Z",
+  "generado_utc": "2026-12-02T17:53:07Z",
   "ventana_dias": 5,
   "nota": "Sismos vistos por el vigía y no despachados: por debajo del umbral de reporte. No se midió su impacto: esto no es una estimación de cero, es la ausencia de una medición.",
   "eventos": [
+    {
+      "usgs_id": "us6000uf4e",
+      "mag": 5.1,
+      "lon": -97.5884,
+      "lat": -36.3028,
+      "depth_km": 10.0,
+      "lugar": "Dorsal de Chile",
+      "origen_utc": "2026-12-02T16:51:04Z",
+      "razon": "M5.1 < umbral M5.5",
+      "iso3": ""
+    },
     {
       "usgs_id": "us6000ueu0",
       "mag": 4.6,
