@@ -234,7 +234,7 @@ sources:
     hdx_dataset: hotosm_col_health_facilities
     license: ODbL-1.0
     vintage: "2026-09-06"
-    insumos_sha256: "ae6bfd34f13572950d51dc4607b02d86196afa9faaf4db9bd8d377dc7391cd85"
+    insumos_sha256: "fc7eba3080d1b059e0fa79a77445ee05e17c282106f83a0fad3c9f19119d9c5b"
     notes: >-
       Extracto OSM de HOT, GeoPackage de ~1 MB, con geometria. Sustituye al REPS
       como fuente de conteo por celda: es la que si trae coordenadas. La URL de
@@ -269,7 +269,7 @@ sources:
     hdx_dataset: hotosm_col_education_facilities
     license: ODbL-1.0
     vintage: "2026-09-06"
-    insumos_sha256: "6d00a841ba4dcd621feab6e62256474c05b8051f0477129ced802a6c48720aa3"
+    insumos_sha256: "0ae1bdc328ee22c2cc8d559c2b54ea9bc081fefb96ff7029fa2f66e927f0deff"
     notes: >-
       Extracto OSM de HOT, GeoPackage de ~5 MB, con geometria. Sustituye al
       directorio del MEN por la misma razon que arriba.
@@ -297,7 +297,7 @@ sources:
     # `columnas=()` y `requerida=False`, y `build.py` no la nombra ni una vez.
     # Un cambio silencioso aguas arriba no puede mover ninguna cifra publicada
     # porque ninguna cifra publicada sale de aqui.
-    insumos_sha256: "52414b4e2da8ae7b6bcdc5d3fe4b088539a948681d9fd3f2bdbe3f3824213cd2"
+    insumos_sha256: "0cc977b932c762ca04c14cc4fd2cc5d4de605b8761503d53c00e0acba36c47c4"
     # ESTE DIGEST CADUCA SOLO, Y NO COMPRA NADA. `airports.csv` es el CSV global
     # de OurAirports y se reescribe **a diario** con las ediciones de cualquier
     # aeropuerto del mundo, asi que fijarlo significa que Colombia no puede
