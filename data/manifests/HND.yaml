@@ -180,7 +180,7 @@ sources:
     hdx_dataset: hotosm_hnd_health_facilities
     license: ODbL-1.0
     vintage: "2026-09-09"
-    insumos_sha256: "d9db4e9afa17e6eb01cef7441ab92f98ac26e5b6b39324bf9640a8698f981a1e"
+    insumos_sha256: "6e65e3805cbea627ab559277f786d7d34b3ffa3f13a877d2e4903ac941af1f94"
     notes: >-
       Extracto OSM de HOT, con geometria. Verificado: existe, es ODbL y publica
       Geopackage. El extracto mezcla POINT, POLYGON y MULTIPOLYGON —un hospital
@@ -196,7 +196,7 @@ sources:
     hdx_dataset: hotosm_hnd_education_facilities
     license: ODbL-1.0
     vintage: "2026-09-09"
-    insumos_sha256: "a582df16003e20e61ca7004349120d865c1172e5702876cd66347283d8e14a55"
+    insumos_sha256: "210456c2d77c10591f64a14ec134b4f92c7b86615e3b8f26f173a31812902162"
     notes: "Extracto OSM de HOT. Verificado: existe, ODbL, con Geopackage."
   - id: worldcover-esa-2021
     layer: landcover
