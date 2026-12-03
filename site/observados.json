@@ -1,6 +1,6 @@
 {
   "schema": "centinela/observados/1.0",
-  "generado_utc": "2026-12-03T02:25:23Z",
+  "generado_utc": "2026-12-03T03:00:26Z",
   "ventana_dias": 5,
   "nota": "Sismos vistos por el vigía y no despachados: por debajo del umbral de reporte. No se midió su impacto: esto no es una estimación de cero, es la ausencia de una medición.",
   "eventos": [
@@ -113,17 +113,6 @@
       "origen_utc": "2026-11-29T07:34:59Z",
       "razon": "M5.3 < umbral M5.5",
       "iso3": ""
-    },
-    {
-      "usgs_id": "us6000ue1k",
-      "mag": 4.6,
-      "lon": -70.2869,
-      "lat": -18.945,
-      "depth_km": 78.8,
-      "lugar": "26 km al NNO de Cuya, Chile",
-      "origen_utc": "2026-11-28T02:55:35Z",
-      "razon": "M4.6 < umbral M5.5",
-      "iso3": "CHL"
     }
   ]
 }
