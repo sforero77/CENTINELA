@@ -1,6 +1,6 @@
 {
   "usgs_id": "us6000uf91",
-  "estado": "preliminar",
+  "estado": "sin_alcance",
   "mag": 5.6,
   "lon": -102.7044,
   "lat": -35.7254,
@@ -8,14 +8,16 @@
   "lugar": "Al sureste de la isla de Pascua",
   "origen_utc": "2026-12-03T02:57:05Z",
   "versiones_procesadas": {
-    "shakemap": 0,
-    "groundfailure": 0
+    "shakemap": 1,
+    "groundfailure": 0,
+    "shakemap_fuente": "us"
   },
   "timestamps": {
     "despachado": "2026-12-03T03:30:30Z",
     "detectado": "2026-12-03T03:25:20Z",
     "preliminar": "2026-12-03T03:25:52Z",
     "preliminar_ultimo": "2026-12-03T03:25:56Z",
+    "sin_alcance": "2026-12-03T03:31:06Z",
     "usgs_origen": "2026-12-03T02:57:05Z"
   },
   "hashes": {},
@@ -23,6 +25,7 @@
   "backtest": false,
   "notas": [
     "sin ShakeMap disponible aun",
-    "sin ShakeMap disponible aun"
+    "sin ShakeMap disponible aun",
+    "ShakeMap v0 -> v1 (us); sin alcance: la poblacion mas cercana esta a 1141 km del epicentro, bajo la clase VI (5,5)"
   ]
 }

@@ -1,20 +1,5 @@
 [
   {
-    "usgs_id": "us6000uf91",
-    "mag": 5.6,
-    "lugar": "Al sureste de la isla de Pascua",
-    "iso3": "CHL",
-    "lon": -102.7044,
-    "lat": -35.7254,
-    "pop_mmi7p": 0.0,
-    "pop_mmi6p": 0.0,
-    "utc": "2026-12-03T02:57:05Z",
-    "shakemap_version": 0,
-    "preliminar": true,
-    "backtest": false,
-    "generado_utc": "2026-12-03T03:25:57Z"
-  },
-  {
     "usgs_id": "us6000u1wn",
     "mag": 6.1,
     "lugar": "15 km al O de Río Grande, Panamá",

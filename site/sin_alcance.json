@@ -3,6 +3,20 @@
   "nota": "Sismos medidos con su ShakeMap en los que ninguna zona habitada llegó a la intensidad VI (MMI 5,5), la clase desde la que este sistema publica cifras. No tienen reporte: el cálculo corrió entero y no hay nadie que contar. Se vuelven a medir si USGS publica un ShakeMap nuevo.",
   "eventos": [
     {
+      "usgs_id": "us6000uf91",
+      "mag": 5.6,
+      "lon": -102.7044,
+      "lat": -35.7254,
+      "depth_km": 10.0,
+      "lugar": "Al sureste de la isla de Pascua",
+      "origen_utc": "2026-12-03T02:57:05Z",
+      "razon": "Se midió con el ShakeMap v1: la sacudida no llegó a zonas habitadas con intensidad VI (MMI 5,5)",
+      "iso3": "",
+      "mmi_max_poblado": null,
+      "shakemap_version": 1,
+      "backtest": false
+    },
+    {
       "usgs_id": "pt26334002",
       "mag": 6.8,
       "lon": -93.598,
