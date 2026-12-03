@@ -1,6 +1,6 @@
 {
   "usgs_id": "us6000uf91",
-  "estado": "detectado",
+  "estado": "preliminar",
   "mag": 5.6,
   "lon": -102.7044,
   "lat": -35.7254,
@@ -13,10 +13,15 @@
   },
   "timestamps": {
     "detectado": "2026-12-03T03:25:20Z",
+    "preliminar": "2026-12-03T03:25:52Z",
+    "preliminar_ultimo": "2026-12-03T03:25:56Z",
     "usgs_origen": "2026-12-03T02:57:05Z"
   },
   "hashes": {},
-  "intentos_preliminar": 0,
+  "intentos_preliminar": 2,
   "backtest": false,
-  "notas": []
+  "notas": [
+    "sin ShakeMap disponible aun",
+    "sin ShakeMap disponible aun"
+  ]
 }
