@@ -189,7 +189,7 @@ sources:
     hdx_dataset: hotosm_ven_health_facilities
     license: ODbL-1.0
     vintage: "2026-09-06"
-    insumos_sha256: "f0539183a7e99b91fbee4b86df8e38ad5383e5585585dddce86e3466e5c7d429"
+    insumos_sha256: "f0e822c1f21db99ad44aa343a9b30f117352de8af7c86ccb304e3e9884e12239"
     notes: >-
       Extracto OSM de HOT, con geometria. Verificado: el dataset existe, es
       ODbL y publica Geopackage. El extracto mezcla POINT, POLYGON y
@@ -202,7 +202,7 @@ sources:
     hdx_dataset: hotosm_ven_education_facilities
     license: ODbL-1.0
     vintage: "2026-09-06"
-    insumos_sha256: "8821ab33924fe8053baa4db142c9d1edeb3ac747ef9a12660b488bec8dc748dc"
+    insumos_sha256: "c209735c3ee83650df1b32a73bbf1d549161328c265765eb3a331e06c2a2cad7"
     notes: "Extracto OSM de HOT. Verificado: existe, ODbL, con Geopackage."
   - id: worldcover-esa-2021
     layer: landcover
