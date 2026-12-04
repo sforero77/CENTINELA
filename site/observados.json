@@ -1,6 +1,6 @@
 {
   "schema": "centinela/observados/1.0",
-  "generado_utc": "2026-12-04T07:00:26Z",
+  "generado_utc": "2026-12-04T07:35:20Z",
   "ventana_dias": 5,
   "nota": "Sismos vistos por el vigía y no despachados: por debajo del umbral de reporte. No se midió su impacto: esto no es una estimación de cero, es la ausencia de una medición.",
   "eventos": [
@@ -124,17 +124,6 @@
       "origen_utc": "2026-11-29T19:32:42Z",
       "razon": "M4.6 < umbral M5.5",
       "iso3": "PAN"
-    },
-    {
-      "usgs_id": "us6000uea9",
-      "mag": 5.3,
-      "lon": -39.5199,
-      "lat": 8.2395,
-      "depth_km": 10.0,
-      "lugar": "Centro de la dorsal mesoatlántica",
-      "origen_utc": "2026-11-29T07:34:59Z",
-      "razon": "M5.3 < umbral M5.5",
-      "iso3": ""
     }
   ]
 }
