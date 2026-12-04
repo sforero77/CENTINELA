@@ -89,15 +89,15 @@
     {
       "usgs_id": "us7000txb8",
       "mag": 5.5,
-      "lon": -90.8534,
-      "lat": 13.5622,
-      "depth_km": 59.7,
-      "lugar": "40 km al S de Puerto San José, Guatemala",
+      "lon": -90.8816,
+      "lat": 13.4974,
+      "depth_km": 48.1,
+      "lugar": "48 km al S de Puerto San José, Guatemala",
       "origen_utc": "2026-11-10T14:54:17Z",
-      "razon": "Se midió con el ShakeMap v6: la sacudida no llegó a zonas habitadas con intensidad VI (MMI 5,5)",
+      "razon": "Se midió con el ShakeMap v7: la sacudida no llegó a zonas habitadas con intensidad VI (MMI 5,5)",
       "iso3": "GTM",
       "mmi_max_poblado": null,
-      "shakemap_version": 6,
+      "shakemap_version": 7,
       "backtest": false
     },
     {
