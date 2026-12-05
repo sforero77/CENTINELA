@@ -81,13 +81,13 @@
     "iso3": "PAN",
     "lon": -80.7566,
     "lat": 7.6069,
-    "pop_mmi7p": 70465.59893494844,
-    "pop_mmi6p": 543449.0714812388,
+    "pop_mmi7p": 67443.05465369299,
+    "pop_mmi6p": 542724.0625770658,
     "utc": "2026-10-09T17:56:08Z",
-    "shakemap_version": 15,
+    "shakemap_version": 16,
     "preliminar": false,
     "backtest": false,
-    "generado_utc": "2026-11-30T20:22:03Z"
+    "generado_utc": "2026-12-05T06:21:13Z"
   },
   {
     "usgs_id": "us6000tjl2",

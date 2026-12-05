@@ -7,51 +7,51 @@
 | Indicador | Estimado |
 |---|---:|
 | Población en MMI≥VI | 540 mil |
-| Población en MMI≥VII | 70 mil |
-| Población en MMI≥VIII | 9.000 |
-| Edificaciones en MMI≥VII | 56 mil |
-| Sedes de salud en MMI≥VII | 15 |
+| Población en MMI≥VII | 67 mil |
+| Población en MMI≥VIII | 8.000 |
+| Edificaciones en MMI≥VII | 54 mil |
+| Sedes de salud en MMI≥VII | 14 |
 | Sedes educativas en MMI≥VII | 76 |
 | Vías primarias y secundarias en MMI≥VII | 230 km |
-| Vías locales en MMI≥VII | 2.200 km |
-| Superficie construida en MMI≥VII | 8,6 km² |
+| Vías locales en MMI≥VII | 2.100 km |
+| Superficie construida en MMI≥VII | 8,3 km² |
 
-El satélite detecta **1,5 veces** más superficie construida de la que explicarían las 56 mil edificaciones registradas en MMI≥VII. La diferencia suele ser asentamiento informal o zona rural dispersa sin mapear: **el conteo de edificaciones se queda corto ahí, y la superficie construida no**.
+El satélite detecta **1,5 veces** más superficie construida de la que explicarían las 54 mil edificaciones registradas en MMI≥VII. La diferencia suele ser asentamiento informal o zona rural dispersa sin mapear: **el conteo de edificaciones se queda corto ahí, y la superficie construida no**.
 
 Las cifras de esta tabla van redondeadas a dos cifras significativas, que es la precisión que un modelo de exposición sostiene. Las exactas están en el CSV municipal y en `report.json`.
 
-De la población en intensidad MMI≥VII, alrededor de **12 mil** personas tienen 65 años o más.
+De la población en intensidad MMI≥VII, alrededor de **11 mil** personas tienen 65 años o más.
 
 ## Municipios más expuestos, por población en MMI≥VII
 
 | # | Municipio | Código | MMI max | Población MMI≥VII |
 |---:|---|---|---:|---:|
-| 1 | Soná | `PA1312` | 7,5 | 22 mil |
-| 2 | Las Tablas | `PA0902` | 7,0 | 12 mil |
+| 1 | Soná | `PA1312` | 7,5 | 21 mil |
+| 2 | Las Tablas | `PA0902` | 7,0 | 10 mil |
 | 3 | Tonosí | `PA0907` | 7,5 | 9.700 |
-| 4 | Los Santos | `PA0903` | 6,5 | 6.200 |
+| 4 | Los Santos | `PA0903` | 6,5 | 6.100 |
 | 5 | Mariato | `PA1306` | 7,5 | 5.100 |
 | 6 | Río de Jesús | `PA1308` | 6,5 | 4.900 |
-| 7 | Pedasí | `PA0905` | 7,0 | 4.200 |
+| 7 | Pedasí | `PA0905` | 7,0 | 4.100 |
 | 8 | Montijo | `PA1307` | 7,5 | 2.100 |
 | 9 | Pocrí | `PA0906` | 6,5 | 1.900 |
 | 10 | Santiago | `PA1311` | 7,0 | 1.000 |
-| 11 | Guararé | `PA0901` | 6,5 | 650 |
-| 12 | Macaracas | `PA0904` | 6,5 | 340 |
-| 13 | Las Minas | `PA0702` | 6,5 | 290 |
-| 14 | Ocú | `PA0704` | 6,5 | 210 |
+| 11 | Las Minas | `PA0702` | 6,5 | 240 |
+| 12 | Ocú | `PA0704` | 6,5 | 210 |
+| 13 | Guararé | `PA0901` | 6,5 | 120 |
+| 14 | Macaracas | `PA0904` | 6,5 | 57 |
 | 15 | La Mesa | `PA1304` | 6,5 | 8 |
 
 ## Deslizamiento y licuefacción
 
-- **Deslizamiento.** Población en celdas de MMI≥VI donde el modelo espera ≥ 0,10 de probabilidad de deslizamiento según `jessee_2018_model.tif`: **34**. USGS declara para este evento alerta **naranja**, con 230 expuestas.
-- **Licuefacción.** Población en celdas de MMI≥VI donde el modelo espera ≥ 0,10 de cobertura areal por licuefacción según `zhu_2017_general_model.tif`: **78 mil**. USGS declara para este evento alerta **naranja**, con 51 mil expuestas.
+- **Deslizamiento.** Población en celdas de MMI≥VI donde el modelo espera ≥ 0,10 de probabilidad de deslizamiento según `jessee_2018_model.tif`: **34**. USGS declara para este evento alerta **naranja**, con 170 expuestas.
+- **Licuefacción.** Población en celdas de MMI≥VI donde el modelo espera ≥ 0,10 de cobertura areal por licuefacción según `zhu_2017_general_model.tif`: **75 mil**. USGS declara para este evento alerta **naranja**, con 30 mil expuestas.
 
 Las dos cifras se cuentan sobre las celdas del corte publicado (MMI≥VI). **No son las de USGS y no se pueden comparar de frente**: aquí se cuenta la población entera de toda celda por encima del umbral, y USGS pondera la población de cada celda por el valor de esa celda. Son dos preguntas distintas sobre el mismo ráster.
 
 **Y el umbral se evalúa en un solo punto por celda: su centroide.** El píxel del ráster es más pequeño que la celda, así que ese punto decide si entra la población entera de la celda o no entra ninguna. No es una estadística areal, y el sesgo que introduce no está medido: puede quedarse corto o pasarse.
 
-Fuente: producto *Ground Failure* de USGS (v14), dominio público.
+Fuente: producto *Ground Failure* de USGS (v15), dominio público.
 
 ## Referencia cruzada
 
@@ -65,6 +65,14 @@ Discrepancia entre GHS-POP y WorldPop en las bandas MMI publicadas: **14,2 %**.
 
 ## Cambios frente a la versión anterior
 
+- ShakeMap: v15 (us) → v16 (us)
+- Ground Failure: v14 (us) → v15 (us)
+- Población en MMI≥VII: 70 mil → 67 mil
+- Población en MMI≥VIII: 9.000 → 8.000
+- Población de 65 años o más en MMI≥VII: 12 mil → 11 mil
+- Edificaciones en MMI≥VII: 56 mil → 54 mil
+- Sedes de salud en MMI≥VII: 15 → 14
+- Población en cobertura areal alta por licuefacción: 78 mil → 75 mil
 - Recálculo con el mismo ShakeMap v15 (us) (cambió el cálculo o el activo de exposición, no USGS)
 - Cambio de convención: las franjas son ahora las clases de intensidad del USGS (VI desde MMI 5,5, VII desde 6,5, VIII desde 7,5), no decimales literales (≥6,0 / ≥7,0 / ≥8,0). Las cifras cambian por la regla, no por los datos.
 - Población en MMI≥VI: 300 mil → 540 mil
@@ -197,10 +205,10 @@ Discrepancia entre GHS-POP y WorldPop en las bandas MMI publicadas: **14,2 %**.
 
 ## Procedencia
 
-- ShakeMap consumido: **v15** de `us`
-- Ground Failure consumido: **v14** de `us`
+- ShakeMap consumido: **v16** de `us`
+- Ground Failure consumido: **v15** de `us`
 - Manifiesto de exposición: [`pan-v0.6`](https://github.com/sforero77/CENTINELA/blob/main/data/manifests/PAN.yaml)
-- Pipeline: `0.1.0` · Generado: 2026-11-30T20:22:03Z
+- Pipeline: `0.1.0` · Generado: 2026-12-05T06:21:13Z
 
 ## Advertencias
 

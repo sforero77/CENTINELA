@@ -8,8 +8,8 @@
   "lugar": "10 km al OSO de Pitaloza Arriba, Panamá",
   "origen_utc": "2026-10-09T17:56:08Z",
   "versiones_procesadas": {
-    "shakemap": 15,
-    "groundfailure": 14,
+    "shakemap": 16,
+    "groundfailure": 15,
     "shakemap_fuente": "us",
     "groundfailure_fuente": "us"
   },
@@ -19,7 +19,7 @@
     "preliminar": "2026-10-09T18:06:01Z",
     "preliminar_ultimo": "2026-10-09T18:10:48Z",
     "publicado": "2026-10-09T18:31:20Z",
-    "publicado_ultimo": "2026-11-30T20:22:06Z",
+    "publicado_ultimo": "2026-12-05T06:21:16Z",
     "usgs_origen": "2026-10-09T17:56:08Z"
   },
   "hashes": {},
@@ -43,6 +43,7 @@
     "ShakeMap v12 (us) -> v14 (us)",
     "ShakeMap v14 (us) -> v15 (us)",
     "reproceso forzado: el pipeline cambio, no los productos",
-    "reproceso forzado: el pipeline cambio, no los productos"
+    "reproceso forzado: el pipeline cambio, no los productos",
+    "ShakeMap v15 (us) -> v16 (us)"
   ]
 }
