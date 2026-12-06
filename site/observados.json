@@ -1,6 +1,6 @@
 {
   "schema": "centinela/observados/1.0",
-  "generado_utc": "2026-12-06T01:05:19Z",
+  "generado_utc": "2026-12-06T01:35:20Z",
   "ventana_dias": 5,
   "nota": "Sismos vistos por el vigía y no despachados: por debajo del umbral de reporte. No se midió su impacto: esto no es una estimación de cero, es la ausencia de una medición.",
   "eventos": [
@@ -113,17 +113,6 @@
       "origen_utc": "2026-12-01T08:03:53Z",
       "razon": "M4.5 < umbral M5.5",
       "iso3": "ARG"
-    },
-    {
-      "usgs_id": "us6000uepy",
-      "mag": 4.6,
-      "lon": -69.0538,
-      "lat": -18.9213,
-      "depth_km": 128.8,
-      "lugar": "58 km al NE de Camiña, Chile",
-      "origen_utc": "2026-12-01T01:31:58Z",
-      "razon": "M4.6 < umbral M5.5",
-      "iso3": "CHL"
     }
   ]
 }
