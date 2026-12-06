@@ -1,6 +1,6 @@
 {
   "schema": "centinela/observados/1.0",
-  "generado_utc": "2026-12-06T15:05:24Z",
+  "generado_utc": "2026-12-06T15:30:26Z",
   "ventana_dias": 5,
   "nota": "Sismos vistos por el vigía y no despachados: por debajo del umbral de reporte. No se midió su impacto: esto no es una estimación de cero, es la ausencia de una medición.",
   "eventos": [
@@ -91,17 +91,6 @@
       "origen_utc": "2026-12-02T16:51:04Z",
       "razon": "M5.1 < umbral M5.5",
       "iso3": ""
-    },
-    {
-      "usgs_id": "us6000ueu0",
-      "mag": 4.6,
-      "lon": -76.3128,
-      "lat": 5.3481,
-      "depth_km": 111.6,
-      "lugar": "13 km al ESE de Bagadó, Colombia",
-      "origen_utc": "2026-12-01T15:27:16Z",
-      "razon": "M4.6 < umbral M5.5",
-      "iso3": "COL"
     }
   ]
 }
