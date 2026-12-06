@@ -297,7 +297,7 @@ sources:
     # `columnas=()` y `requerida=False`, y `build.py` no la nombra ni una vez.
     # Un cambio silencioso aguas arriba no puede mover ninguna cifra publicada
     # porque ninguna cifra publicada sale de aqui.
-    insumos_sha256: "06475f5b393378960ced5c9bbc3f6a0ce89609797b2244e3097c41cb758dd704"
+    insumos_sha256: "e5d36bf62d23950ee67ccd6edbbdfed2bf361630aeb0920df7e189b08f5faa57"
     # ESTE DIGEST CADUCA SOLO, Y NO COMPRA NADA. `airports.csv` es el CSV global
     # de OurAirports y se reescribe **a diario** con las ediciones de cualquier
     # aeropuerto del mundo, asi que fijarlo significa que Colombia no puede
