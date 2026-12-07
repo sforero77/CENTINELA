@@ -61,15 +61,15 @@
     {
       "usgs_id": "us7000tyy8",
       "mag": 5.9,
-      "lon": -75.9238,
-      "lat": -15.1438,
-      "depth_km": 21.9,
-      "lugar": "85 km al ONO de San Juan, Perú",
+      "lon": -75.9582,
+      "lat": -15.1217,
+      "depth_km": 13.0,
+      "lugar": "89 km al ONO de San Juan, Perú",
       "origen_utc": "2026-11-18T06:07:42Z",
-      "razon": "Se midió con el ShakeMap v4: la sacudida no llegó a zonas habitadas con intensidad VI (MMI 5,5)",
+      "razon": "Se midió con el ShakeMap v5: la sacudida no llegó a zonas habitadas con intensidad VI (MMI 5,5)",
       "iso3": "PER",
       "mmi_max_poblado": null,
-      "shakemap_version": 4,
+      "shakemap_version": 5,
       "backtest": false
     },
     {

@@ -2,13 +2,13 @@
   "usgs_id": "us7000tyy8",
   "estado": "sin_alcance",
   "mag": 5.9,
-  "lon": -75.9238,
-  "lat": -15.1438,
-  "depth_km": 21.895,
-  "lugar": "85 km al ONO de San Juan, Perú",
+  "lon": -75.9582,
+  "lat": -15.1217,
+  "depth_km": 13.0,
+  "lugar": "89 km al ONO de San Juan, Perú",
   "origen_utc": "2026-11-18T06:07:42Z",
   "versiones_procesadas": {
-    "shakemap": 4,
+    "shakemap": 5,
     "groundfailure": 0,
     "shakemap_fuente": "us"
   },
@@ -19,6 +19,7 @@
     "publicado": "2026-11-18T06:31:05Z",
     "publicado_ultimo": "2026-11-19T14:31:18Z",
     "sin_alcance": "2026-11-21T16:28:21Z",
+    "sin_alcance_ultimo": "2026-12-07T17:29:04Z",
     "usgs_origen": "2026-11-18T06:07:42Z"
   },
   "hashes": {},
@@ -29,6 +30,7 @@
     "ShakeMap v0 -> v2 (us)",
     "ShakeMap v2 (us) -> v3 (us)",
     "ShakeMap v3 (us) -> v4 (us)",
-    "reproceso forzado: el pipeline cambio, no los productos; sin alcance: la poblacion mas cercana esta a 45 km del epicentro, bajo la clase VI (5,5)"
+    "reproceso forzado: el pipeline cambio, no los productos; sin alcance: la poblacion mas cercana esta a 45 km del epicentro, bajo la clase VI (5,5)",
+    "ShakeMap v4 (us) -> v5 (us); sin alcance: la poblacion mas cercana esta a 44 km del epicentro, bajo la clase VI (5,5)"
   ]
 }
