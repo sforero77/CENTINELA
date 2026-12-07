@@ -1,9 +1,20 @@
 {
   "schema": "centinela/observados/1.0",
-  "generado_utc": "2026-12-07T01:00:22Z",
+  "generado_utc": "2026-12-07T01:25:22Z",
   "ventana_dias": 5,
   "nota": "Sismos vistos por el vigía y no despachados: por debajo del umbral de reporte. No se midió su impacto: esto no es una estimación de cero, es la ausencia de una medición.",
   "eventos": [
+    {
+      "usgs_id": "us6000ug75",
+      "mag": 5.0,
+      "lon": -91.8821,
+      "lat": 15.697,
+      "depth_km": 222.6,
+      "lugar": "6 km al ONO de Santa Ana Huista, Guatemala",
+      "origen_utc": "2026-12-07T01:08:45Z",
+      "razon": "M5.0 < umbral M5.5",
+      "iso3": "GTM"
+    },
     {
       "usgs_id": "us6000ug4w",
       "mag": 5.0,
