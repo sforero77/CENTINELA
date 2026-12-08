@@ -1,9 +1,20 @@
 {
   "schema": "centinela/observados/1.0",
-  "generado_utc": "2026-12-08T11:45:25Z",
+  "generado_utc": "2026-12-08T12:20:26Z",
   "ventana_dias": 5,
   "nota": "Sismos vistos por el vigía y no despachados: por debajo del umbral de reporte. No se midió su impacto: esto no es una estimación de cero, es la ausencia de una medición.",
   "eventos": [
+    {
+      "usgs_id": "us6000ugyx",
+      "mag": 4.5,
+      "lon": -65.2931,
+      "lat": -20.7143,
+      "depth_km": 325.1,
+      "lugar": "11 km al SO de Camargo, Bolivia",
+      "origen_utc": "2026-12-08T11:59:43Z",
+      "razon": "M4.5 < umbral M5.5",
+      "iso3": "BOL"
+    },
     {
       "usgs_id": "us6000ug9m",
       "mag": 5.0,
