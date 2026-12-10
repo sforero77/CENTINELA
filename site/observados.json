@@ -1,6 +1,6 @@
 {
   "schema": "centinela/observados/1.0",
-  "generado_utc": "2026-12-10T08:50:25Z",
+  "generado_utc": "2026-12-10T09:15:20Z",
   "ventana_dias": 5,
   "nota": "Sismos vistos por el vigía y no despachados: por debajo del umbral de reporte. No se midió su impacto: esto no es una estimación de cero, es la ausencia de una medición.",
   "eventos": [
@@ -124,17 +124,6 @@
       "origen_utc": "2026-12-05T10:40:51Z",
       "razon": "M4.7 < umbral M5.5",
       "iso3": "MEX"
-    },
-    {
-      "usgs_id": "us6000ufwi",
-      "mag": 4.5,
-      "lon": -78.172,
-      "lat": -1.7153,
-      "depth_km": 151.4,
-      "lugar": "23 km al O de Palora, Ecuador",
-      "origen_utc": "2026-12-05T09:12:04Z",
-      "razon": "M4.5 < umbral M5.5",
-      "iso3": "ECU"
     }
   ]
 }
