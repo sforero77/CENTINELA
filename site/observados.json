@@ -1,6 +1,6 @@
 {
   "schema": "centinela/observados/1.0",
-  "generado_utc": "2026-12-10T21:15:24Z",
+  "generado_utc": "2026-12-10T22:00:26Z",
   "ventana_dias": 5,
   "nota": "Sismos vistos por el vigía y no despachados: por debajo del umbral de reporte. No se midió su impacto: esto no es una estimación de cero, es la ausencia de una medición.",
   "eventos": [
@@ -113,17 +113,6 @@
       "origen_utc": "2026-12-06T18:31:24Z",
       "razon": "M5.0 < umbral M5.5",
       "iso3": ""
-    },
-    {
-      "usgs_id": "us6000ug04",
-      "mag": 4.7,
-      "lon": -75.459,
-      "lat": -8.0127,
-      "depth_km": 10.0,
-      "lugar": "88 km al NO de Campo Verde, Perú",
-      "origen_utc": "2026-12-05T21:55:39Z",
-      "razon": "M4.7 < umbral M5.5",
-      "iso3": "PER"
     }
   ]
 }
