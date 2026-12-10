@@ -1,9 +1,20 @@
 {
   "schema": "centinela/observados/1.0",
-  "generado_utc": "2026-12-10T22:00:26Z",
+  "generado_utc": "2026-12-10T22:05:22Z",
   "ventana_dias": 5,
   "nota": "Sismos vistos por el vigía y no despachados: por debajo del umbral de reporte. No se midió su impacto: esto no es una estimación de cero, es la ausencia de una medición.",
   "eventos": [
+    {
+      "usgs_id": "us6000uhkr",
+      "mag": 4.6,
+      "lon": -66.6947,
+      "lat": 10.6966,
+      "depth_km": 10.0,
+      "lugar": "19 km al ENE de Caraballeda, Venezuela",
+      "origen_utc": "2026-12-10T21:21:23Z",
+      "razon": "M4.6 < umbral M5.5",
+      "iso3": "VEN"
+    },
     {
       "usgs_id": "us6000uhhs",
       "mag": 4.7,
