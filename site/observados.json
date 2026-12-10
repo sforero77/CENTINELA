@@ -1,9 +1,20 @@
 {
   "schema": "centinela/observados/1.0",
-  "generado_utc": "2026-12-10T01:10:23Z",
+  "generado_utc": "2026-12-10T01:45:20Z",
   "ventana_dias": 5,
   "nota": "Sismos vistos por el vigía y no despachados: por debajo del umbral de reporte. No se midió su impacto: esto no es una estimación de cero, es la ausencia de una medición.",
   "eventos": [
+    {
+      "usgs_id": "us6000uhd0",
+      "mag": 4.5,
+      "lon": -77.9126,
+      "lat": 4.995,
+      "depth_km": 10.0,
+      "lugar": "60 km al O de Pizarro, Colombia",
+      "origen_utc": "2026-12-09T22:28:35Z",
+      "razon": "M4.5 < umbral M5.5",
+      "iso3": "COL"
+    },
     {
       "usgs_id": "us6000uh99",
       "mag": 4.5,
