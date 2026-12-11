@@ -1,5 +1,5 @@
 {
-  "generado_utc": "2026-12-11T20:40:21Z",
+  "generado_utc": "2026-12-11T21:16:07Z",
   "objetivo": {
     "p50_min": 60,
     "p95_min": 90,
@@ -241,8 +241,8 @@
     "p50_min": 5.0,
     "p90_min": 5.0,
     "peor_min": 7.8,
-    "revisiones": 2246,
-    "latidos": 201
+    "revisiones": 2234,
+    "latidos": 200
   },
   "latidos": [
     {
