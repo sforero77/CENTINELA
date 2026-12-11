@@ -2,13 +2,13 @@
   "usgs_id": "pt26282000",
   "estado": "publicado",
   "mag": 7.7,
-  "lon": -80.7566,
-  "lat": 7.6069,
+  "lon": -80.7906,
+  "lat": 7.5803,
   "depth_km": 10.0,
-  "lugar": "10 km al OSO de Pitaloza Arriba, Panamá",
+  "lugar": "15 km al OSO de Pitaloza Arriba, Panamá",
   "origen_utc": "2026-10-09T17:56:08Z",
   "versiones_procesadas": {
-    "shakemap": 16,
+    "shakemap": 17,
     "groundfailure": 15,
     "shakemap_fuente": "us",
     "groundfailure_fuente": "us"
@@ -19,7 +19,7 @@
     "preliminar": "2026-10-09T18:06:01Z",
     "preliminar_ultimo": "2026-10-09T18:10:48Z",
     "publicado": "2026-10-09T18:31:20Z",
-    "publicado_ultimo": "2026-12-05T06:21:16Z",
+    "publicado_ultimo": "2026-12-11T21:16:16Z",
     "usgs_origen": "2026-10-09T17:56:08Z"
   },
   "hashes": {},
@@ -44,6 +44,7 @@
     "ShakeMap v14 (us) -> v15 (us)",
     "reproceso forzado: el pipeline cambio, no los productos",
     "reproceso forzado: el pipeline cambio, no los productos",
-    "ShakeMap v15 (us) -> v16 (us)"
+    "ShakeMap v15 (us) -> v16 (us)",
+    "ShakeMap v16 (us) -> v17 (us)"
   ]
 }

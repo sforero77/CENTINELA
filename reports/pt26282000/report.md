@@ -1,4 +1,4 @@
-# Exposición sísmica: M7,7 · 10 km al OSO de Pitaloza Arriba, Panamá
+# Exposición sísmica: M7,7 · 15 km al OSO de Pitaloza Arriba, Panamá
 
 **Evento USGS:** `pt26282000` · **Origen:** 2026-10-09T17:56:08Z UTC · **Profundidad:** 10,0 km
 
@@ -65,6 +65,9 @@ Discrepancia entre GHS-POP y WorldPop en las bandas MMI publicadas: **14,2 %**.
 
 ## Cambios frente a la versión anterior
 
+- ShakeMap: v16 (us) → v17 (us)
+- Epicentro: reubicado 5 km
+- Ninguna cifra publicada cambia frente a la versión anterior.
 - ShakeMap: v15 (us) → v16 (us)
 - Ground Failure: v14 (us) → v15 (us)
 - Población en MMI≥VII: 70 mil → 67 mil
@@ -205,10 +208,10 @@ Discrepancia entre GHS-POP y WorldPop en las bandas MMI publicadas: **14,2 %**.
 
 ## Procedencia
 
-- ShakeMap consumido: **v16** de `us`
+- ShakeMap consumido: **v17** de `us`
 - Ground Failure consumido: **v15** de `us`
 - Manifiesto de exposición: [`pan-v0.6`](https://github.com/sforero77/CENTINELA/blob/main/data/manifests/PAN.yaml)
-- Pipeline: `0.1.0` · Generado: 2026-12-05T06:21:13Z
+- Pipeline: `0.1.0` · Generado: 2026-12-11T21:16:14Z
 
 ## Advertencias
 

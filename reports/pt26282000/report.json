@@ -5,13 +5,13 @@
     "mag": 7.7,
     "depth_km": 10.0,
     "utc": "2026-10-09T17:56:08Z",
-    "lugar": "10 km al OSO de Pitaloza Arriba, Panamá",
+    "lugar": "15 km al OSO de Pitaloza Arriba, Panamá",
     "pager_alert": "orange",
-    "lon": -80.7566,
-    "lat": 7.6069
+    "lon": -80.7906,
+    "lat": 7.5803
   },
   "inputs": {
-    "shakemap_version": 16,
+    "shakemap_version": 17,
     "groundfailure_version": 15,
     "exposure_manifest": "pan-v0.6",
     "modelo_deslizamiento": "jessee_2018_model.tif",
@@ -26,20 +26,20 @@
     "pop_mmi6p": 542724.0625770658,
     "pop_mmi7p": 67443.05465369299,
     "pop_mmi8p": 8049.34185539186,
-    "pop_65p_mmi7p": 10981.8614359959,
-    "pop_65p_mmi6p": 72856.3928140544,
+    "pop_65p_mmi7p": 10981.861435995894,
+    "pop_65p_mmi6p": 72856.39281405466,
     "bld_mmi6p": 346525.0,
     "built_m2_mmi6p": 65869393.0,
     "health_mmi6p": 268.0,
     "edu_mmi6p": 817.0,
-    "road_km_mmi6p": 12320.311328283111,
-    "road_km_principal_mmi6p": 1292.106408832166,
+    "road_km_mmi6p": 12320.311328283065,
+    "road_km_principal_mmi6p": 1292.1064088321677,
     "bld_mmi7p": 53796.0,
     "built_m2_mmi7p": 8253241.0,
     "health_mmi7p": 14.0,
     "edu_mmi7p": 76.0,
-    "road_km_mmi7p": 2326.615718326646,
-    "road_km_principal_mmi7p": 225.37840260174855,
+    "road_km_mmi7p": 2326.61571832665,
+    "road_km_principal_mmi7p": 225.37840260174846,
     "pop_ls_alta": 34.06986062787473,
     "pop_lq_alta": 74942.75260707457
   },
@@ -167,6 +167,9 @@
     "mapa_png": "mapa_general.png"
   },
   "changelog": [
+    "ShakeMap: v16 (us) → v17 (us)",
+    "Epicentro: reubicado 5 km",
+    "Ninguna cifra publicada cambia frente a la versión anterior.",
     "ShakeMap: v15 (us) → v16 (us)",
     "Ground Failure: v14 (us) → v15 (us)",
     "Población en MMI≥VII: 70 mil → 67 mil",
@@ -354,6 +357,6 @@
     "No reemplaza a los servicios geológicos ni a las unidades de gestión del riesgo.",
     "Fuentes, vintages y versiones consumidas: ver manifiesto enlazado."
   ],
-  "generado_utc": "2026-12-05T06:21:13Z",
+  "generado_utc": "2026-12-11T21:16:14Z",
   "pipeline_version": "0.1.0"
 }

@@ -77,17 +77,17 @@
   {
     "usgs_id": "pt26282000",
     "mag": 7.7,
-    "lugar": "10 km al OSO de Pitaloza Arriba, Panamá",
+    "lugar": "15 km al OSO de Pitaloza Arriba, Panamá",
     "iso3": "PAN",
-    "lon": -80.7566,
-    "lat": 7.6069,
+    "lon": -80.7906,
+    "lat": 7.5803,
     "pop_mmi7p": 67443.05465369299,
     "pop_mmi6p": 542724.0625770658,
     "utc": "2026-10-09T17:56:08Z",
-    "shakemap_version": 16,
+    "shakemap_version": 17,
     "preliminar": false,
     "backtest": false,
-    "generado_utc": "2026-12-05T06:21:13Z"
+    "generado_utc": "2026-12-11T21:16:14Z"
   },
   {
     "usgs_id": "us6000tjl2",
