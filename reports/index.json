@@ -17,17 +17,17 @@
   {
     "usgs_id": "us6000u1cf",
     "mag": 6.0,
-    "lugar": "3 km al NO de La Tronosa, Panamá",
+    "lugar": "7 km al NNE de La Tronosa, Panamá",
     "iso3": "PAN",
-    "lon": -80.6075,
-    "lat": 7.4601,
-    "pop_mmi7p": 3133.451355656609,
-    "pop_mmi6p": 19115.63314963854,
+    "lon": -80.5552,
+    "lat": 7.4977,
+    "pop_mmi7p": 6053.565915486775,
+    "pop_mmi6p": 23618.088348787976,
     "utc": "2026-10-10T04:14:01Z",
-    "shakemap_version": 6,
+    "shakemap_version": 7,
     "preliminar": false,
     "backtest": false,
-    "generado_utc": "2026-11-30T20:28:12Z"
+    "generado_utc": "2026-12-11T21:16:08Z"
   },
   {
     "usgs_id": "pt26282001",
