@@ -2,13 +2,13 @@
   "usgs_id": "us6000udq5",
   "estado": "sin_alcance",
   "mag": 5.7,
-  "lon": -109.2958,
-  "lat": 19.8135,
+  "lon": -109.3733,
+  "lat": 19.7952,
   "depth_km": 10.0,
   "lugar": "Región de las islas Revillagigedo",
   "origen_utc": "2026-11-26T15:26:44Z",
   "versiones_procesadas": {
-    "shakemap": 3,
+    "shakemap": 4,
     "groundfailure": 0,
     "shakemap_fuente": "us"
   },
@@ -16,7 +16,7 @@
     "despachado": "2026-11-27T15:25:21Z",
     "detectado": "2026-11-26T15:50:25Z",
     "sin_alcance": "2026-11-26T15:51:07Z",
-    "sin_alcance_ultimo": "2026-11-28T14:28:56Z",
+    "sin_alcance_ultimo": "2026-12-12T20:59:45Z",
     "usgs_origen": "2026-11-26T15:26:44Z"
   },
   "hashes": {},
@@ -25,6 +25,7 @@
   "notas": [
     "ShakeMap v0 -> v1 (us); sin alcance: la poblacion mas cercana esta a 342 km del epicentro, bajo la clase VI (5,5)",
     "ShakeMap v1 (us) -> v2 (us); sin alcance: la poblacion mas cercana esta a 342 km del epicentro, bajo la clase VI (5,5)",
-    "ShakeMap v2 (us) -> v3 (us); sin alcance: la poblacion mas cercana esta a 342 km del epicentro, bajo la clase VI (5,5)"
+    "ShakeMap v2 (us) -> v3 (us); sin alcance: la poblacion mas cercana esta a 342 km del epicentro, bajo la clase VI (5,5)",
+    "ShakeMap v3 (us) -> v4 (us); sin alcance: la poblacion mas cercana esta a 346 km del epicentro, bajo la clase VI (5,5)"
   ]
 }
