@@ -1,6 +1,6 @@
 {
   "schema": "centinela/observados/1.0",
-  "generado_utc": "2026-12-12T10:20:21Z",
+  "generado_utc": "2026-12-12T11:05:20Z",
   "ventana_dias": 5,
   "nota": "Sismos vistos por el vigía y no despachados: por debajo del umbral de reporte. No se midió su impacto: esto no es una estimación de cero, es la ausencia de una medición.",
   "eventos": [
@@ -101,17 +101,6 @@
       "lugar": "133 km al ENE de Diego de Almagro, Chile",
       "origen_utc": "2026-12-07T13:12:14Z",
       "razon": "M5.0 < umbral M5.5",
-      "iso3": "CHL"
-    },
-    {
-      "usgs_id": "us6000ug99",
-      "mag": 4.5,
-      "lon": -68.5418,
-      "lat": -22.1442,
-      "depth_km": 114.9,
-      "lugar": "52 km al NE de Calama, Chile",
-      "origen_utc": "2026-12-07T11:01:04Z",
-      "razon": "M4.5 < umbral M5.5",
       "iso3": "CHL"
     }
   ]
