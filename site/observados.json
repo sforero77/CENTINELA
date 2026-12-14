@@ -1,17 +1,17 @@
 {
   "schema": "centinela/observados/1.0",
-  "generado_utc": "2026-12-14T00:25:19Z",
+  "generado_utc": "2026-12-14T01:25:20Z",
   "ventana_dias": 5,
   "nota": "Sismos vistos por el vigía y no despachados: por debajo del umbral de reporte. No se midió su impacto: esto no es una estimación de cero, es la ausencia de una medición.",
   "eventos": [
     {
       "usgs_id": "us7000u61z",
       "mag": 5.2,
-      "lon": -96.4317,
-      "lat": 16.3067,
+      "lon": -96.4709,
+      "lat": 16.2543,
       "depth_km": 10.0,
-      "lugar": "2 km al OSO de San Cristóbal Amatlán, México",
-      "origen_utc": "2026-12-13T22:09:51Z",
+      "lugar": "5 km al ESE de Santa Catarina Roatina, México",
+      "origen_utc": "2026-12-13T22:09:50Z",
       "razon": "M5.2 < umbral M5.5",
       "iso3": "MEX"
     },
