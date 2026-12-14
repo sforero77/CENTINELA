@@ -1,9 +1,20 @@
 {
   "schema": "centinela/observados/1.0",
-  "generado_utc": "2026-12-14T09:10:21Z",
+  "generado_utc": "2026-12-14T10:10:20Z",
   "ventana_dias": 5,
   "nota": "Sismos vistos por el vigía y no despachados: por debajo del umbral de reporte. No se midió su impacto: esto no es una estimación de cero, es la ausencia de una medición.",
   "eventos": [
+    {
+      "usgs_id": "us7000u63p",
+      "mag": 4.6,
+      "lon": -67.9471,
+      "lat": -30.6321,
+      "depth_km": 10.0,
+      "lugar": "45 km al O de San Agustín de Valle Fértil, Argentina",
+      "origen_utc": "2026-12-14T08:49:49Z",
+      "razon": "M4.6 < umbral M5.5",
+      "iso3": "ARG"
+    },
     {
       "usgs_id": "us7000u61z",
       "mag": 5.2,
