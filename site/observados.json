@@ -1,6 +1,6 @@
 {
   "schema": "centinela/observados/1.0",
-  "generado_utc": "2026-12-15T12:50:19Z",
+  "generado_utc": "2026-12-15T13:20:20Z",
   "ventana_dias": 5,
   "nota": "Sismos vistos por el vigía y no despachados: por debajo del umbral de reporte. No se midió su impacto: esto no es una estimación de cero, es la ausencia de una medición.",
   "eventos": [
@@ -102,17 +102,6 @@
       "origen_utc": "2026-12-10T16:56:47Z",
       "razon": "M4.7 < umbral M5.5",
       "iso3": "ARG"
-    },
-    {
-      "usgs_id": "us6000uhgr",
-      "mag": 4.9,
-      "lon": -77.5909,
-      "lat": -3.3682,
-      "depth_km": 10.0,
-      "lugar": "110 km al E de Gualaquiza, Ecuador",
-      "origen_utc": "2026-12-10T13:16:31Z",
-      "razon": "M4.9 < umbral M5.5",
-      "iso3": "ECU"
     }
   ]
 }
