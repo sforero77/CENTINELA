@@ -1,9 +1,20 @@
 {
   "schema": "centinela/observados/1.0",
-  "generado_utc": "2026-12-16T06:05:22Z",
+  "generado_utc": "2026-12-16T06:20:20Z",
   "ventana_dias": 5,
   "nota": "Sismos vistos por el vigía y no despachados: por debajo del umbral de reporte. No se midió su impacto: esto no es una estimación de cero, es la ausencia de una medición.",
   "eventos": [
+    {
+      "usgs_id": "us7000u6hb",
+      "mag": 5.4,
+      "lon": -93.887,
+      "lat": 14.994,
+      "depth_km": 47.6,
+      "lugar": "91 km al SO de El Palmarcito, México",
+      "origen_utc": "2026-12-16T05:59:49Z",
+      "razon": "M5.4 < umbral M5.5",
+      "iso3": "MEX"
+    },
     {
       "usgs_id": "us7000u6gr",
       "mag": 4.5,
