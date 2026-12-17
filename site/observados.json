@@ -1,6 +1,6 @@
 {
   "schema": "centinela/observados/1.0",
-  "generado_utc": "2026-12-17T06:55:24Z",
+  "generado_utc": "2026-12-17T08:00:25Z",
   "ventana_dias": 5,
   "nota": "Sismos vistos por el vigía y no despachados: por debajo del umbral de reporte. No se midió su impacto: esto no es una estimación de cero, es la ausencia de una medición.",
   "eventos": [
@@ -113,17 +113,6 @@
       "origen_utc": "2026-12-13T00:32:25Z",
       "razon": "M4.5 < umbral M5.5",
       "iso3": "CHL"
-    },
-    {
-      "usgs_id": "us7000u5th",
-      "mag": 4.8,
-      "lon": -94.057,
-      "lat": 15.835,
-      "depth_km": 81.9,
-      "lugar": "29 km al SO de San Luqueño, México",
-      "origen_utc": "2026-12-12T07:59:20Z",
-      "razon": "M4.8 < umbral M5.5",
-      "iso3": "MEX"
     }
   ]
 }
