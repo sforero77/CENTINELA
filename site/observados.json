@@ -1,6 +1,6 @@
 {
   "schema": "centinela/observados/1.0",
-  "generado_utc": "2026-12-18T00:30:43Z",
+  "generado_utc": "2026-12-18T00:35:26Z",
   "ventana_dias": 5,
   "nota": "Sismos vistos por el vigía y no despachados: por debajo del umbral de reporte. No se midió su impacto: esto no es una estimación de cero, es la ausencia de una medición.",
   "eventos": [
@@ -102,17 +102,6 @@
       "origen_utc": "2026-12-13T10:34:46Z",
       "razon": "M4.5 < umbral M5.5",
       "iso3": "MEX"
-    },
-    {
-      "usgs_id": "us7000u5x9",
-      "mag": 4.5,
-      "lon": -68.6009,
-      "lat": -21.1518,
-      "depth_km": 138.4,
-      "lugar": "36 km al ONO de Ollagüe, Chile",
-      "origen_utc": "2026-12-13T00:32:25Z",
-      "razon": "M4.5 < umbral M5.5",
-      "iso3": "CHL"
     }
   ]
 }
