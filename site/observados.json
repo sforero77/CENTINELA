@@ -1,6 +1,6 @@
 {
   "schema": "centinela/observados/1.0",
-  "generado_utc": "2026-12-18T12:10:24Z",
+  "generado_utc": "2026-12-18T12:45:25Z",
   "ventana_dias": 5,
   "nota": "Sismos vistos por el vigía y no despachados: por debajo del umbral de reporte. No se midió su impacto: esto no es una estimación de cero, es la ausencia de una medición.",
   "eventos": [
@@ -91,17 +91,6 @@
       "origen_utc": "2026-12-13T22:09:50Z",
       "razon": "M5.2 < umbral M5.5",
       "iso3": "MEX"
-    },
-    {
-      "usgs_id": "us7000u609",
-      "mag": 4.6,
-      "lon": -71.4399,
-      "lat": -30.6675,
-      "depth_km": 58.1,
-      "lugar": "24 km al OSO de Ovalle, Chile",
-      "origen_utc": "2026-12-13T12:41:11Z",
-      "razon": "M4.6 < umbral M5.5",
-      "iso3": "CHL"
     }
   ]
 }
