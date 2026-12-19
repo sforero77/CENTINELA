@@ -1,6 +1,6 @@
 {
   "usgs_id": "us7000u78e",
-  "estado": "detectado",
+  "estado": "preliminar",
   "mag": 5.5,
   "lon": -91.9133,
   "lat": 13.7809,
@@ -13,10 +13,13 @@
   },
   "timestamps": {
     "detectado": "2026-12-19T05:15:43Z",
+    "preliminar": "2026-12-19T05:16:24Z",
     "usgs_origen": "2026-12-19T04:56:46Z"
   },
   "hashes": {},
-  "intentos_preliminar": 0,
+  "intentos_preliminar": 1,
   "backtest": false,
-  "notas": []
+  "notas": [
+    "sin ShakeMap disponible aun"
+  ]
 }
