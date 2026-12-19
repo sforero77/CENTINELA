@@ -1,6 +1,6 @@
 {
   "usgs_id": "us7000u78e",
-  "estado": "preliminar",
+  "estado": "sin_alcance",
   "mag": 5.5,
   "lon": -91.9133,
   "lat": 13.7809,
@@ -8,19 +8,22 @@
   "lugar": "56 km al S de Champerico, Guatemala",
   "origen_utc": "2026-12-19T04:56:46Z",
   "versiones_procesadas": {
-    "shakemap": 0,
-    "groundfailure": 0
+    "shakemap": 1,
+    "groundfailure": 0,
+    "shakemap_fuente": "us"
   },
   "timestamps": {
     "despachado": "2026-12-19T05:20:37Z",
     "detectado": "2026-12-19T05:15:43Z",
     "preliminar": "2026-12-19T05:16:24Z",
+    "sin_alcance": "2026-12-19T05:21:15Z",
     "usgs_origen": "2026-12-19T04:56:46Z"
   },
   "hashes": {},
   "intentos_preliminar": 1,
   "backtest": false,
   "notas": [
-    "sin ShakeMap disponible aun"
+    "sin ShakeMap disponible aun",
+    "ShakeMap v0 -> v1 (us); sin alcance: la poblacion mas cercana esta a 46 km del epicentro, bajo la clase VI (5,5)"
   ]
 }

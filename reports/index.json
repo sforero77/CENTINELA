@@ -1,20 +1,5 @@
 [
   {
-    "usgs_id": "us7000u78e",
-    "mag": 5.5,
-    "lugar": "56 km al S de Champerico, Guatemala",
-    "iso3": "GTM",
-    "lon": -91.9133,
-    "lat": 13.7809,
-    "pop_mmi7p": 0.0,
-    "pop_mmi6p": 0.0,
-    "utc": "2026-12-19T04:56:46Z",
-    "shakemap_version": 0,
-    "preliminar": true,
-    "backtest": false,
-    "generado_utc": "2026-12-19T05:16:26Z"
-  },
-  {
     "usgs_id": "us6000u1wn",
     "mag": 6.1,
     "lugar": "15 km al O de Río Grande, Panamá",
