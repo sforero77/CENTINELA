@@ -1,0 +1,22 @@
+{
+  "usgs_id": "us7000u78e",
+  "estado": "detectado",
+  "mag": 5.5,
+  "lon": -91.9133,
+  "lat": 13.7809,
+  "depth_km": 35.0,
+  "lugar": "56 km al S de Champerico, Guatemala",
+  "origen_utc": "2026-12-19T04:56:46Z",
+  "versiones_procesadas": {
+    "shakemap": 0,
+    "groundfailure": 0
+  },
+  "timestamps": {
+    "detectado": "2026-12-19T05:15:43Z",
+    "usgs_origen": "2026-12-19T04:56:46Z"
+  },
+  "hashes": {},
+  "intentos_preliminar": 0,
+  "backtest": false,
+  "notas": []
+}
