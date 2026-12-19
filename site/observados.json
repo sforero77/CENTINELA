@@ -1,9 +1,20 @@
 {
   "schema": "centinela/observados/1.0",
-  "generado_utc": "2026-12-19T04:15:23Z",
+  "generado_utc": "2026-12-19T04:35:37Z",
   "ventana_dias": 5,
   "nota": "Sismos vistos por el vigía y no despachados: por debajo del umbral de reporte. No se midió su impacto: esto no es una estimación de cero, es la ausencia de una medición.",
   "eventos": [
+    {
+      "usgs_id": "us7000u78b",
+      "mag": 5.3,
+      "lon": -91.8242,
+      "lat": 13.8943,
+      "depth_km": 35.0,
+      "lugar": "45 km al SSE de Champerico, Guatemala",
+      "origen_utc": "2026-12-19T04:12:31Z",
+      "razon": "M5.3 < umbral M5.5",
+      "iso3": "GTM"
+    },
     {
       "usgs_id": "us7000u76t",
       "mag": 5.1,
