@@ -28,6 +28,7 @@ import re
 import shutil
 import threading
 from collections.abc import Iterator
+from decimal import ROUND_HALF_UP, Decimal
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -1873,7 +1874,13 @@ def test_abrir_un_foco_dice_su_area_y_dibuja_su_perimetro(pagina: Any) -> None:
     )
     # Y que el panel ensene esa cifra y no otra. El formato lleva un decimal por
     # debajo de 10 km² y ninguno por encima.
-    en_pantalla = f"{esperado:.1f}" if esperado < 10 else str(round(esperado))
+    #
+    # REDONDEO DE JAVASCRIPT, NO DE PYTHON. `round()` de Python lleva los medios
+    # al par (18,5 -> 18) y `Math.round`/`toFixed` del visor los suben (18,5 ->
+    # 19). Con 25 celdas de 0,74 km² el area es 18,5 justos, y el 19-dic la
+    # prueba exigia 18 a un panel que decia 19 bien. Se redondea como el visor.
+    paso = Decimal("0.1") if esperado < 10 else Decimal("1")
+    en_pantalla = str(Decimal(esperado).quantize(paso, rounding=ROUND_HALF_UP))
     assert en_pantalla.replace(".", ",") in texto or en_pantalla in texto, (
         f"el panel deberia decir {en_pantalla} km²: {texto!r}"
     )
@@ -2321,10 +2328,28 @@ def test_el_filtro_de_pais_tambien_recorta_la_tarjeta_y_la_lista_de_menores(
 
     # El pais que mas sismos menores tiene en la ventana, para que el recorte
     # deje algo y no todo: elegir uno sin ninguno probaria menos.
+    #
+    # LA CAPA SON DOS FICHEROS, NO UNO. Desde el 21-nov-2026 los sismos medidos
+    # sin alcance (`sin_alcance.json`) van en la misma capa que los de por debajo
+    # del umbral, sin repetir un id ni pintar uno que ya tiene reporte. Esta
+    # cuenta leia solo `observados.json`: el 19-dic, con ARG puesto, el visor
+    # contaba bien cuatro —tres menores y el M6,6 de Loncopue de 2023— y la
+    # prueba esperaba tres. Se cuenta lo que la capa dice contener, leido de los
+    # ficheros y no del estado del visor, para que la comparacion siga siendo
+    # contra algo que el visor no controla.
     reparto = pagina.evaluate(
-        """() => fetch('observados.json').then(r => r.json()).then(d => {
+        """() => Promise.all([
+             fetch('reports/index.json').then(r => (r.ok ? r.json() : [])).catch(() => []),
+             fetch('sin_alcance.json').then(r => (r.ok ? r.json() : {})).catch(() => ({})),
+             fetch('observados.json').then(r => r.json()),
+           ]).then(([reportes, sinAlcance, observados]) => {
+             const lista = Array.isArray(reportes) ? reportes : [];
+             const conReporte = new Set(lista.map(e => e.usgs_id));
+             const vistos = new Set();
              const cuenta = {};
-             for (const e of d.eventos || []) {
+             for (const e of [...(sinAlcance.eventos || []), ...(observados.eventos || [])]) {
+               if (conReporte.has(e.usgs_id) || vistos.has(e.usgs_id)) continue;
+               vistos.add(e.usgs_id);
                if (e.iso3) cuenta[e.iso3] = (cuenta[e.iso3] || 0) + 1;
              }
              return cuenta;

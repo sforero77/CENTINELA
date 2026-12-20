@@ -83,9 +83,27 @@ def test_cada_tema_particiona_por_su_cuenta(manifest: Manifest, fetcher: HttpFet
         type_=THEME_TRANSPORTATION[1],
     )
     assert edificios and vias
-    assert {f.url.rsplit("/", 1)[-1] for f in edificios} != {
-        f.url.rsplit("/", 1)[-1] for f in vias
-    }, "los dos temas devolvieron los mismos indices: revisar la seleccion por tema"
+    # SE COMPARA LA URL ENTERA, NO EL NOMBRE DEL ITEM.
+    #
+    # Cada coleccion numera sus items desde 00000, asi que `00014.json` de
+    # edificios y `00014.json` de vias son ficheros distintos que se llaman
+    # igual. Desde el release 2026-11-18.0 la caja de Quibdo cae en el item 14
+    # de los dos temas, y la version anterior de esta prueba, que comparaba solo
+    # el nombre, se puso roja todas las noches desde el 16-nov sin que hubiera
+    # nada mal en la seleccion.
+    assert {f.url for f in edificios} != {f.url for f in vias}, (
+        "los dos temas devolvieron las mismas URL: revisar la seleccion por tema"
+    )
+    # Y lo que de verdad importa: que el parquet que se leeria sea del tema
+    # pedido. Una seleccion reutilizada entre temas apuntaria aqui al tema ajeno.
+    for ficheros, (tema, tipo) in (
+        (edificios, THEME_BUILDINGS),
+        (vias, THEME_TRANSPORTATION),
+    ):
+        for url in resolve_data_urls(fetcher, ficheros):
+            assert f"theme={tema}/type={tipo}/" in url, (
+                f"un fichero de {tema}/{tipo} resuelve a un parquet de otro tema: {url}"
+            )
 
 
 @pytest.fixture(scope="module")
