@@ -13,6 +13,12 @@ queda quieto», y quedarse quieta es la única forma de desmentirse.
 El guardia lee la versión más alta de `reports/*/report.json` y exige que sea la
 que citan. Si mañana sale una v16, esta prueba se pone roja y el texto se
 actualiza con ella.
+
+EL PAÍS TAMBIÉN LO PONE EL CATÁLOGO (20-dic-2026). La plantilla decía
+«Venezuela» a mano, y el 11-dic el de Panamá (`pt26282000`) pasó a v17 y dejó
+atrás al de Venezuela (v16). La prueba exigía «el de Venezuela llegó a v17»,
+una frase falsa: obedecerla habría publicado un error para ponerla en verde.
+Ahora el país sale del `lugar` del mismo evento que da la versión.
 """
 
 from __future__ import annotations
@@ -31,8 +37,8 @@ RAIZ = Path(__file__).resolve().parents[2]
 #: también en una ruta o en un identificador, y un guardia que empareje eso
 #: aprueba por cualquier coincidencia.
 CITAS: tuple[tuple[str, str], ...] = (
-    ("site/index.html", "el de Venezuela llegó a v{v}"),
-    ("site/status.html", "el de Venezuela a v{v}"),
+    ("site/index.html", "el de {pais} llegó a v{v}"),
+    ("site/status.html", "el de {pais} a v{v}"),
 )
 
 
@@ -45,6 +51,17 @@ def _version_mas_alta() -> tuple[int, str]:
         if version > mejor[0]:
             mejor = (version, ruta.parent.name)
     return mejor
+
+
+def _pais_del_evento(evento: str) -> str:
+    """El país del `lugar` publicado: lo que va tras la última coma.
+
+    «15 km al OSO de Pitaloza Arriba, Panamá» → «Panamá». Un lugar sin coma
+    —mar abierto— no es de ningún país y no sirve de ejemplo: devuelve "".
+    """
+    datos = json.loads((RAIZ / "reports" / evento / "report.json").read_text(encoding="utf-8"))
+    lugar = str(datos.get("event", {}).get("lugar") or "")
+    return lugar.rsplit(",", 1)[1].strip() if "," in lugar else ""
 
 
 def test_hay_catalogo_que_leer() -> None:
@@ -64,8 +81,13 @@ def test_hay_catalogo_que_leer() -> None:
 def test_la_version_citada_es_la_del_catalogo(documento: str, plantilla: str) -> None:
     """Y si el catálogo avanza, el texto avanza con él."""
     version, evento = _version_mas_alta()
+    pais = _pais_del_evento(evento)
+    assert pais, (
+        f"el evento {evento} (v{version}) no trae país en su lugar: la frase de "
+        f"{documento} necesita otro ejemplo"
+    )
     texto = (RAIZ / documento).read_text(encoding="utf-8")
-    esperada = plantilla.format(v=version)
+    esperada = plantilla.format(pais=pais, v=version)
 
     assert esperada in texto, (
         f"{documento} no dice «{esperada}». La versión más alta publicada es la "
