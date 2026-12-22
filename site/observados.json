@@ -1,9 +1,20 @@
 {
   "schema": "centinela/observados/1.0",
-  "generado_utc": "2026-12-22T20:50:28Z",
+  "generado_utc": "2026-12-22T21:05:26Z",
   "ventana_dias": 5,
   "nota": "Sismos vistos por el vigía y no despachados: por debajo del umbral de reporte. No se midió su impacto: esto no es una estimación de cero, es la ausencia de una medición.",
   "eventos": [
+    {
+      "usgs_id": "us7000u7y1",
+      "mag": 4.7,
+      "lon": -78.6952,
+      "lat": 3.902,
+      "depth_km": 10.0,
+      "lugar": "152 km al OSO de Santa Genoveva de Docordó, Colombia",
+      "origen_utc": "2026-12-22T19:55:01Z",
+      "razon": "M4.7 < umbral M5.5",
+      "iso3": "COL"
+    },
     {
       "usgs_id": "us7000u7uc",
       "mag": 4.9,
