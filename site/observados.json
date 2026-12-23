@@ -1,6 +1,6 @@
 {
   "schema": "centinela/observados/1.0",
-  "generado_utc": "2026-12-23T13:40:40Z",
+  "generado_utc": "2026-12-23T14:25:29Z",
   "ventana_dias": 5,
   "nota": "Sismos vistos por el vigía y no despachados: por debajo del umbral de reporte. No se midió su impacto: esto no es una estimación de cero, es la ausencia de una medición.",
   "eventos": [
@@ -190,17 +190,6 @@
       "origen_utc": "2026-12-18T22:05:27Z",
       "razon": "M4.5 < umbral M5.5",
       "iso3": "MEX"
-    },
-    {
-      "usgs_id": "us7000u72r",
-      "mag": 4.5,
-      "lon": -67.1044,
-      "lat": -23.8365,
-      "depth_km": 179.3,
-      "lugar": "90 km al ONO de San Antonio de los Cobres, Argentina",
-      "origen_utc": "2026-12-18T14:24:18Z",
-      "razon": "M4.5 < umbral M5.5",
-      "iso3": "ARG"
     }
   ]
 }
