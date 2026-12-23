@@ -1,9 +1,20 @@
 {
   "schema": "centinela/observados/1.0",
-  "generado_utc": "2026-12-23T05:10:25Z",
+  "generado_utc": "2026-12-23T05:25:41Z",
   "ventana_dias": 5,
   "nota": "Sismos vistos por el vigía y no despachados: por debajo del umbral de reporte. No se midió su impacto: esto no es una estimación de cero, es la ausencia de una medición.",
   "eventos": [
+    {
+      "usgs_id": "us7000u804",
+      "mag": 4.7,
+      "lon": -80.3572,
+      "lat": 7.406,
+      "depth_km": 10.0,
+      "lugar": "7 km al SE de El Cacao, Panamá",
+      "origen_utc": "2026-12-23T00:45:13Z",
+      "razon": "M4.7 < umbral M5.5",
+      "iso3": "PAN"
+    },
     {
       "usgs_id": "us7000u7zv",
       "mag": 4.7,
