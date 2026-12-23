@@ -1,9 +1,20 @@
 {
   "schema": "centinela/observados/1.0",
-  "generado_utc": "2026-12-23T10:30:43Z",
+  "generado_utc": "2026-12-23T10:35:24Z",
   "ventana_dias": 5,
   "nota": "Sismos vistos por el vigía y no despachados: por debajo del umbral de reporte. No se midió su impacto: esto no es una estimación de cero, es la ausencia de una medición.",
   "eventos": [
+    {
+      "usgs_id": "us7000u820",
+      "mag": 4.6,
+      "lon": -68.7062,
+      "lat": -20.3034,
+      "depth_km": 122.8,
+      "lugar": "99 km al E de La Tirana, Chile",
+      "origen_utc": "2026-12-23T09:11:12Z",
+      "razon": "M4.6 < umbral M5.5",
+      "iso3": "CHL"
+    },
     {
       "usgs_id": "us7000u804",
       "mag": 4.7,
