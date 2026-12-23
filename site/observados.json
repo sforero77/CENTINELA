@@ -1,6 +1,6 @@
 {
   "schema": "centinela/observados/1.0",
-  "generado_utc": "2026-12-23T22:15:25Z",
+  "generado_utc": "2026-12-23T22:40:27Z",
   "ventana_dias": 5,
   "nota": "Sismos vistos por el vigía y no despachados: por debajo del umbral de reporte. No se midió su impacto: esto no es una estimación de cero, es la ausencia de una medición.",
   "eventos": [
@@ -168,17 +168,6 @@
       "origen_utc": "2026-12-19T04:12:31Z",
       "razon": "M5.3 < umbral M5.5",
       "iso3": "GTM"
-    },
-    {
-      "usgs_id": "us7000u76t",
-      "mag": 5.1,
-      "lon": -66.6654,
-      "lat": -23.1934,
-      "depth_km": 202.8,
-      "lugar": "100 km al O de El Aguilar, Argentina",
-      "origen_utc": "2026-12-18T22:38:17Z",
-      "razon": "M5.1 < umbral M5.5",
-      "iso3": "ARG"
     }
   ]
 }
