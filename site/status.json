@@ -1,5 +1,5 @@
 {
-  "generado_utc": "2026-12-22T23:10:27Z",
+  "generado_utc": "2026-12-23T00:10:26Z",
   "objetivo": {
     "p50_min": 60,
     "p95_min": 90,
@@ -245,12 +245,6 @@
     "latidos": 201
   },
   "latidos": [
-    {
-      "utc": "2026-12-17T13:05:26Z",
-      "revisados": 8,
-      "relevantes": 0,
-      "revisiones": 13
-    },
     {
       "utc": "2026-12-17T14:10:20Z",
       "revisados": 8,
@@ -1442,6 +1436,12 @@
     {
       "utc": "2026-12-22T23:10:27Z",
       "revisados": 12,
+      "relevantes": 0,
+      "revisiones": 13
+    },
+    {
+      "utc": "2026-12-23T00:10:25Z",
+      "revisados": 14,
       "relevantes": 0,
       "revisiones": 13
     }
