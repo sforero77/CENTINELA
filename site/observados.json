@@ -1,9 +1,20 @@
 {
   "schema": "centinela/observados/1.0",
-  "generado_utc": "2026-12-23T04:15:26Z",
+  "generado_utc": "2026-12-23T05:10:25Z",
   "ventana_dias": 5,
   "nota": "Sismos vistos por el vigía y no despachados: por debajo del umbral de reporte. No se midió su impacto: esto no es una estimación de cero, es la ausencia de una medición.",
   "eventos": [
+    {
+      "usgs_id": "us7000u7zv",
+      "mag": 4.7,
+      "lon": -66.1691,
+      "lat": -22.3661,
+      "depth_km": 266.7,
+      "lugar": "62 km al NO de Abra Pampa, Argentina",
+      "origen_utc": "2026-12-23T00:05:05Z",
+      "razon": "M4.7 < umbral M5.5",
+      "iso3": "ARG"
+    },
     {
       "usgs_id": "us7000u7y1",
       "mag": 4.7,
