@@ -1,9 +1,20 @@
 {
   "schema": "centinela/observados/1.0",
-  "generado_utc": "2026-12-24T19:30:26Z",
+  "generado_utc": "2026-12-24T19:55:24Z",
   "ventana_dias": 5,
   "nota": "Sismos vistos por el vigía y no despachados: por debajo del umbral de reporte. No se midió su impacto: esto no es una estimación de cero, es la ausencia de una medición.",
   "eventos": [
+    {
+      "usgs_id": "us7000u8bl",
+      "mag": 4.5,
+      "lon": -71.3057,
+      "lat": -35.4832,
+      "depth_km": 93.2,
+      "lugar": "17 km al ENE de San Clemente, Chile",
+      "origen_utc": "2026-12-24T14:41:51Z",
+      "razon": "M4.5 < umbral M5.5",
+      "iso3": "CHL"
+    },
     {
       "usgs_id": "us7000u8ac",
       "mag": 4.5,
