@@ -1,9 +1,20 @@
 {
   "schema": "centinela/observados/1.0",
-  "generado_utc": "2026-12-25T03:45:40Z",
+  "generado_utc": "2026-12-25T04:20:22Z",
   "ventana_dias": 5,
   "nota": "Sismos vistos por el vigía y no despachados: por debajo del umbral de reporte. No se midió su impacto: esto no es una estimación de cero, es la ausencia de una medición.",
   "eventos": [
+    {
+      "usgs_id": "us7000u8ep",
+      "mag": 4.5,
+      "lon": -66.6767,
+      "lat": -21.6658,
+      "depth_km": 236.4,
+      "lugar": "93 km al SSO de Atocha, Bolivia",
+      "origen_utc": "2026-12-25T03:29:13Z",
+      "razon": "M4.5 < umbral M5.5",
+      "iso3": "BOL"
+    },
     {
       "usgs_id": "us7000u8bl",
       "mag": 4.5,
