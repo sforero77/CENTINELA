@@ -1,6 +1,6 @@
 {
   "schema": "centinela/observados/1.0",
-  "generado_utc": "2026-12-25T05:20:29Z",
+  "generado_utc": "2026-12-25T05:50:29Z",
   "ventana_dias": 5,
   "nota": "Sismos vistos por el vigía y no despachados: por debajo del umbral de reporte. No se midió su impacto: esto no es una estimación de cero, es la ausencia de una medición.",
   "eventos": [
@@ -168,17 +168,6 @@
       "origen_utc": "2026-12-20T08:01:10Z",
       "razon": "M4.9 < umbral M5.5",
       "iso3": ""
-    },
-    {
-      "usgs_id": "us7000u7dn",
-      "mag": 4.9,
-      "lon": -87.1141,
-      "lat": 12.4815,
-      "depth_km": 123.4,
-      "lugar": "6 km al E de Corinto, Nicaragua",
-      "origen_utc": "2026-12-20T05:48:14Z",
-      "razon": "M4.9 < umbral M5.5",
-      "iso3": "NIC"
     }
   ]
 }
