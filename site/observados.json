@@ -1,6 +1,6 @@
 {
   "schema": "centinela/observados/1.0",
-  "generado_utc": "2026-12-26T00:00:27Z",
+  "generado_utc": "2026-12-26T00:10:24Z",
   "ventana_dias": 5,
   "nota": "Sismos vistos por el vigía y no despachados: por debajo del umbral de reporte. No se midió su impacto: esto no es una estimación de cero, es la ausencia de una medición.",
   "eventos": [
@@ -146,17 +146,6 @@
       "origen_utc": "2026-12-21T07:23:11Z",
       "razon": "M5.0 < umbral M5.5",
       "iso3": "ARG"
-    },
-    {
-      "usgs_id": "us7000u7ic",
-      "mag": 4.8,
-      "lon": -92.0008,
-      "lat": -0.0743,
-      "depth_km": 10.0,
-      "lugar": "150 km al NO de Puerto Villamil, Ecuador",
-      "origen_utc": "2026-12-21T00:06:19Z",
-      "razon": "M4.8 < umbral M5.5",
-      "iso3": "ECU"
     }
   ]
 }
