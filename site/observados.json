@@ -1,18 +1,18 @@
 {
   "schema": "centinela/observados/1.0",
-  "generado_utc": "2026-12-28T20:00:27Z",
+  "generado_utc": "2026-12-28T21:00:27Z",
   "ventana_dias": 5,
   "nota": "Sismos vistos por el vigía y no despachados: por debajo del umbral de reporte. No se midió su impacto: esto no es una estimación de cero, es la ausencia de una medición.",
   "eventos": [
     {
       "usgs_id": "us7000u928",
-      "mag": 5.4,
-      "lon": -90.149,
-      "lat": 12.9215,
-      "depth_km": 36.9,
-      "lugar": "82 km al SSO de Acajutla, El Salvador",
-      "origen_utc": "2026-12-28T19:48:16Z",
-      "razon": "M5.4 < umbral M5.5",
+      "mag": 5.3,
+      "lon": -90.1782,
+      "lat": 12.8949,
+      "depth_km": 26.2,
+      "lugar": "86 km al SSO de Acajutla, El Salvador",
+      "origen_utc": "2026-12-28T19:48:14Z",
+      "razon": "M5.3 < umbral M5.5",
       "iso3": "SLV"
     },
     {
