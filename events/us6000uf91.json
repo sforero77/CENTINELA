@@ -2,13 +2,13 @@
   "usgs_id": "us6000uf91",
   "estado": "sin_alcance",
   "mag": 5.6,
-  "lon": -102.7044,
-  "lat": -35.7254,
+  "lon": -102.7214,
+  "lat": -35.8941,
   "depth_km": 10.0,
   "lugar": "Al sureste de la isla de Pascua",
   "origen_utc": "2026-12-03T02:57:05Z",
   "versiones_procesadas": {
-    "shakemap": 3,
+    "shakemap": 4,
     "groundfailure": 0,
     "shakemap_fuente": "us"
   },
@@ -18,7 +18,7 @@
     "preliminar": "2026-12-03T03:25:52Z",
     "preliminar_ultimo": "2026-12-03T03:25:56Z",
     "sin_alcance": "2026-12-03T03:31:06Z",
-    "sin_alcance_ultimo": "2026-12-04T05:36:05Z",
+    "sin_alcance_ultimo": "2026-12-28T12:01:54Z",
     "usgs_origen": "2026-12-03T02:57:05Z"
   },
   "hashes": {},
@@ -29,6 +29,7 @@
     "sin ShakeMap disponible aun",
     "ShakeMap v0 -> v1 (us); sin alcance: la poblacion mas cercana esta a 1141 km del epicentro, bajo la clase VI (5,5)",
     "ShakeMap v1 (us) -> v2 (us); sin alcance: la poblacion mas cercana esta a 1141 km del epicentro, bajo la clase VI (5,5)",
-    "ShakeMap v2 (us) -> v3 (us); sin alcance: la poblacion mas cercana esta a 1141 km del epicentro, bajo la clase VI (5,5)"
+    "ShakeMap v2 (us) -> v3 (us); sin alcance: la poblacion mas cercana esta a 1141 km del epicentro, bajo la clase VI (5,5)",
+    "ShakeMap v3 (us) -> v4 (us); sin alcance: la poblacion mas cercana esta a 1156 km del epicentro, bajo la clase VI (5,5)"
   ]
 }

@@ -19,15 +19,15 @@
     {
       "usgs_id": "us6000uf91",
       "mag": 5.6,
-      "lon": -102.7044,
-      "lat": -35.7254,
+      "lon": -102.7214,
+      "lat": -35.8941,
       "depth_km": 10.0,
       "lugar": "Al sureste de la isla de Pascua",
       "origen_utc": "2026-12-03T02:57:05Z",
-      "razon": "Se midió con el ShakeMap v3: la sacudida no llegó a zonas habitadas con intensidad VI (MMI 5,5)",
+      "razon": "Se midió con el ShakeMap v4: la sacudida no llegó a zonas habitadas con intensidad VI (MMI 5,5)",
       "iso3": "",
       "mmi_max_poblado": null,
-      "shakemap_version": 3,
+      "shakemap_version": 4,
       "backtest": false
     },
     {
