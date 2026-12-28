@@ -1,9 +1,20 @@
 {
   "schema": "centinela/observados/1.0",
-  "generado_utc": "2026-12-28T06:45:38Z",
+  "generado_utc": "2026-12-28T07:40:27Z",
   "ventana_dias": 5,
   "nota": "Sismos vistos por el vigía y no despachados: por debajo del umbral de reporte. No se midió su impacto: esto no es una estimación de cero, es la ausencia de una medición.",
   "eventos": [
+    {
+      "usgs_id": "us7000u8z2",
+      "mag": 4.5,
+      "lon": -71.4942,
+      "lat": -29.7404,
+      "depth_km": 50.4,
+      "lugar": "27 km al NNO de Coquimbo, Chile",
+      "origen_utc": "2026-12-28T07:21:05Z",
+      "razon": "M4.5 < umbral M5.5",
+      "iso3": "CHL"
+    },
     {
       "usgs_id": "us7000u8y8",
       "mag": 4.6,
