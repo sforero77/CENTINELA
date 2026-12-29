@@ -1,9 +1,20 @@
 {
   "schema": "centinela/observados/1.0",
-  "generado_utc": "2026-12-29T08:50:23Z",
+  "generado_utc": "2026-12-29T09:15:24Z",
   "ventana_dias": 5,
   "nota": "Sismos vistos por el vigía y no despachados: por debajo del umbral de reporte. No se midió su impacto: esto no es una estimación de cero, es la ausencia de una medición.",
   "eventos": [
+    {
+      "usgs_id": "us7000u96g",
+      "mag": 4.6,
+      "lon": -72.9947,
+      "lat": 6.8046,
+      "depth_km": 143.0,
+      "lugar": "6 km al NNO de Cepitá, Colombia",
+      "origen_utc": "2026-12-29T08:50:21Z",
+      "razon": "M4.6 < umbral M5.5",
+      "iso3": "COL"
+    },
     {
       "usgs_id": "us7000u928",
       "mag": 5.3,
