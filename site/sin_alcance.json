@@ -3,6 +3,20 @@
   "nota": "Sismos medidos con su ShakeMap en los que ninguna zona habitada llegó a la intensidad VI (MMI 5,5), la clase desde la que este sistema publica cifras. No tienen reporte: el cálculo corrió entero y no hay nadie que contar. Se vuelven a medir si USGS publica un ShakeMap nuevo.",
   "eventos": [
     {
+      "usgs_id": "us7000u9d2",
+      "mag": 6.0,
+      "lon": -66.7402,
+      "lat": -23.9806,
+      "depth_km": 186.9,
+      "lugar": "50 km al ONO de San Antonio de los Cobres, Argentina",
+      "origen_utc": "2026-12-30T13:08:41Z",
+      "razon": "Se midió con el ShakeMap v1: la sacudida no llegó a zonas habitadas con intensidad VI (MMI 5,5)",
+      "iso3": "ARG",
+      "mmi_max_poblado": null,
+      "shakemap_version": 1,
+      "backtest": false
+    },
+    {
       "usgs_id": "us7000u78e",
       "mag": 5.5,
       "lon": -91.9133,

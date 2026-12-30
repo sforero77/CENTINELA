@@ -1,6 +1,6 @@
 {
   "usgs_id": "us7000u9d2",
-  "estado": "detectado",
+  "estado": "sin_alcance",
   "mag": 6.0,
   "lon": -66.7402,
   "lat": -23.9806,
@@ -8,15 +8,19 @@
   "lugar": "50 km al ONO de San Antonio de los Cobres, Argentina",
   "origen_utc": "2026-12-30T13:08:41Z",
   "versiones_procesadas": {
-    "shakemap": 0,
-    "groundfailure": 0
+    "shakemap": 1,
+    "groundfailure": 0,
+    "shakemap_fuente": "us"
   },
   "timestamps": {
     "detectado": "2026-12-30T13:30:45Z",
+    "sin_alcance": "2026-12-30T13:31:31Z",
     "usgs_origen": "2026-12-30T13:08:41Z"
   },
   "hashes": {},
   "intentos_preliminar": 0,
   "backtest": false,
-  "notas": []
+  "notas": [
+    "ShakeMap v0 -> v1 (us); sin alcance: la poblacion mas cercana esta a 4 km del epicentro, bajo la clase VI (5,5)"
+  ]
 }
