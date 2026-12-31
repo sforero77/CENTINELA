@@ -10,10 +10,10 @@
       "depth_km": 186.9,
       "lugar": "50 km al ONO de San Antonio de los Cobres, Argentina",
       "origen_utc": "2026-12-30T13:08:41Z",
-      "razon": "Se midió con el ShakeMap v3: la sacudida no llegó a zonas habitadas con intensidad VI (MMI 5,5)",
+      "razon": "Se midió con el ShakeMap v4: la sacudida no llegó a zonas habitadas con intensidad VI (MMI 5,5)",
       "iso3": "ARG",
       "mmi_max_poblado": null,
-      "shakemap_version": 3,
+      "shakemap_version": 4,
       "backtest": false
     },
     {

@@ -8,8 +8,8 @@
   "lugar": "50 km al ONO de San Antonio de los Cobres, Argentina",
   "origen_utc": "2026-12-30T13:08:41Z",
   "versiones_procesadas": {
-    "shakemap": 3,
-    "groundfailure": 2,
+    "shakemap": 4,
+    "groundfailure": 3,
     "shakemap_fuente": "us",
     "groundfailure_fuente": "us"
   },
@@ -17,7 +17,7 @@
     "despachado": "2026-12-31T13:00:39Z",
     "detectado": "2026-12-30T13:30:45Z",
     "sin_alcance": "2026-12-30T13:31:31Z",
-    "sin_alcance_ultimo": "2026-12-30T15:21:28Z",
+    "sin_alcance_ultimo": "2026-12-31T13:26:08Z",
     "usgs_origen": "2026-12-30T13:08:41Z"
   },
   "hashes": {},
@@ -26,6 +26,7 @@
   "notas": [
     "ShakeMap v0 -> v1 (us); sin alcance: la poblacion mas cercana esta a 4 km del epicentro, bajo la clase VI (5,5)",
     "ShakeMap v1 (us) -> v2 (us); sin alcance: la poblacion mas cercana esta a 4 km del epicentro, bajo la clase VI (5,5)",
-    "ShakeMap v2 (us) -> v3 (us); sin alcance: la poblacion mas cercana esta a 4 km del epicentro, bajo la clase VI (5,5)"
+    "ShakeMap v2 (us) -> v3 (us); sin alcance: la poblacion mas cercana esta a 4 km del epicentro, bajo la clase VI (5,5)",
+    "ShakeMap v3 (us) -> v4 (us); sin alcance: la poblacion mas cercana esta a 4 km del epicentro, bajo la clase VI (5,5)"
   ]
 }
