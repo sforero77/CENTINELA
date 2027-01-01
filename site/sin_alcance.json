@@ -75,15 +75,15 @@
     {
       "usgs_id": "pt26325050",
       "mag": 6.7,
-      "lon": -75.9419,
-      "lat": -10.837,
+      "lon": -75.9785,
+      "lat": -10.8742,
       "depth_km": 125.0,
-      "lugar": "13 km al NE de Carhuamayo, Perú",
+      "lugar": "7 km al NE de Carhuamayo, Perú",
       "origen_utc": "2026-11-21T00:09:17Z",
-      "razon": "Se midió con el ShakeMap v6: la población llegó a MMI 5,0, por debajo de la intensidad VI (MMI 5,5)",
+      "razon": "Se midió con el ShakeMap v7: la población llegó a MMI 5,0, por debajo de la intensidad VI (MMI 5,5)",
       "iso3": "PER",
       "mmi_max_poblado": 5.0,
-      "shakemap_version": 6,
+      "shakemap_version": 7,
       "backtest": false
     },
     {
