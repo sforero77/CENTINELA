@@ -1,9 +1,20 @@
 {
   "schema": "centinela/observados/1.0",
-  "generado_utc": "2027-01-02T08:30:20Z",
+  "generado_utc": "2027-01-02T09:20:33Z",
   "ventana_dias": 5,
   "nota": "Sismos vistos por el vigía y no despachados: por debajo del umbral de reporte. No se midió su impacto: esto no es una estimación de cero, es la ausencia de una medición.",
   "eventos": [
+    {
+      "usgs_id": "us7000u9v6",
+      "mag": 4.9,
+      "lon": -72.7933,
+      "lat": -14.1954,
+      "depth_km": 94.1,
+      "lugar": "13 km al O de Pataypampa, Perú",
+      "origen_utc": "2027-01-02T08:59:41Z",
+      "razon": "M4.9 < umbral M5.5",
+      "iso3": "PER"
+    },
     {
       "usgs_id": "us7000u9ue",
       "mag": 4.6,
